@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بنك أسئلة تمريض الأطفال الشامل - Pediatric Nursing Mastery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --font-sans: 'Inter', 'Tajawal', -apple-system, BlinkMacSystemFont, sans-serif;
+      --q-scale: 1rem;
+    }
+
+    /* 4 Medical-Grade Color Themes */
+    [data-theme="obsidian"] {
+      --bg-base: #090b14;
+      --bg-surface: #111625;
+      --bg-elevated: #171e31;
+      --bg-glass: rgba(17, 22, 37, 0.85);
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(99, 102, 241, 0.45);
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --accent: #6366f1;
+      --accent-hover: #818cf8;
+      --accent-soft: rgba(99, 102, 241, 0.16);
+      --accent-2: #06b6d4;
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.14);
+      --danger: #f43f5e;
+      --danger-soft: rgba(244, 63, 94, 0.14);
+      --warn: #f59e0b;
+      --warn-soft: rgba(245, 158, 11, 0.14);
+      --laser: #ff2a5f;
+      --laser-glow: rgba(255, 42, 95, 0.7);
+    }
+
+    [data-theme="emerald"] {
+      --bg-base: #061311;
+      --bg-surface: #0b1f1c;
+      --bg-elevated: #112c27;
+      --bg-glass: rgba(11, 31, 28, 0.86);
+      --border-subtle: rgba(110, 231, 183, 0.14);
+      --border-strong: rgba(16, 185, 129, 0.5);
+      --text-primary: #ecfdf5;
+      --text-secondary: #99d5c0;
+      --text-muted: #5ea38c;
+      --accent: #10b981;
+      --accent-hover: #34d399;
+      --accent-soft: rgba(16, 185, 129, 0.16);
+      --accent-2: #2dd4bf;
+      --success: #34d399;
+      --success-soft: rgba(52, 211, 153, 0.15);
+      --danger: #fb7185;
+      --danger-soft: rgba(251, 113, 133, 0.15);
+      --warn: #fbbf24;
+      --warn-soft: rgba(251, 191, 36, 0.15);
+      --laser: #00f5d4;
+      --laser-glow: rgba(0, 245, 212, 0.7);
+    }
+
+    [data-theme="midnight"] {
+      --bg-base: #0c1220;
+      --bg-surface: #152036;
+      --bg-elevated: #1d2c48;
+      --bg-glass: rgba(21, 32, 54, 0.86);
+      --border-subtle: rgba(125, 211, 252, 0.14);
+      --border-strong: rgba(56, 189, 248, 0.45);
+      --text-primary: #f0f9ff;
+      --text-secondary: #93c5fd;
+      --text-muted: #64748b;
+      --accent: #38bdf8;
+      --accent-hover: #7dd3fc;
+      --accent-soft: rgba(56, 189, 248, 0.16);
+      --accent-2: #818cf8;
+      --success: #22c55e;
+      --success-soft: rgba(34, 197, 94, 0.15);
+      --danger: #ef4444;
+      --danger-soft: rgba(239, 68, 68, 0.15);
+      --warn: #f59e0b;
+      --warn-soft: rgba(245, 158, 11, 0.15);
+      --laser: #38bdf8;
+      --laser-glow: rgba(56, 189, 248, 0.75);
+    }
+
+    [data-theme="paper"] {
+      --bg-base: #f4f1ea;
+      --bg-surface: #ffffff;
+      --bg-elevated: #f9f7f2;
+      --bg-glass: rgba(255, 255, 255, 0.88);
+      --border-subtle: rgba(30, 41, 59, 0.11);
+      --border-strong: rgba(79, 70, 229, 0.45);
+      --text-primary: #1e293b;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --accent: #4f46e5;
+      --accent-hover: #4338ca;
+      --accent-soft: rgba(79, 70, 229, 0.1);
+      --accent-2: #0891b2;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.1);
+      --danger: #e11d48;
+      --danger-soft: rgba(225, 29, 72, 0.1);
+      --warn: #d97706;
+      --warn-soft: rgba(217, 119, 6, 0.1);
+      --laser: #e11d48;
+      --laser-glow: rgba(225, 29, 72, 0.55);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg-base);
+      color: var(--text-primary);
+      transition: background 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+
+    .bento-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 1.25rem;
+      box-shadow: 0 12px 32px -12px rgba(0,0,0,0.28);
+    }
+    .bento-glass {
+      background: var(--bg-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .text-sec { color: var(--text-secondary); }
+    .text-mut { color: var(--text-muted); }
+
+    /* Precision Laser Pointer */
+    body.laser-on, body.laser-on * { cursor: none !important; }
+    #laser-cursor {
+      position: fixed;
+      width: 14px;
+      height: 14px;
+      border-radius: 9999px;
+      background: var(--laser);
+      box-shadow: 0 0 12px 4px var(--laser-glow), 0 0 24px 8px var(--laser-glow);
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      display: none;
+    }
+    body.laser-on #laser-cursor { display: block; }
+
+    /* Smooth Question Stage Animation */
+    @keyframes stageIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .stage-animate { animation: stageIn 0.25s ease forwards; }
+
+    /* Option Styles */
+    .opt-btn {
+      background: var(--bg-elevated);
+      border: 1.5px solid var(--border-subtle);
+      color: var(--text-primary);
+      transition: all 0.16s ease;
+    }
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+    .opt-btn.opt-correct {
+      background: var(--success-soft) !important;
+      border-color: var(--success) !important;
+    }
+    .opt-btn.opt-wrong {
+      background: var(--danger-soft) !important;
+      border-color: var(--danger) !important;
+    }
+    .opt-btn.opt-selected {
+      background: var(--accent-soft) !important;
+      border-color: var(--accent) !important;
+    }
+    .opt-btn.opt-eliminated {
+      opacity: 0.38;
+      text-decoration: line-through;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--border-subtle); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+    /* Mastery Ring Transition */
+    #ring-progress {
+      transition: stroke-dashoffset 0.5s ease, stroke 0.3s ease;
+    }
+
+    .q-dynamic-size { font-size: var(--q-scale); }
+
+    /* Print Styles for Answer Key */
+    @media print {
+      body { background: #fff !important; color: #000 !important; }
+      #sidebar, #topbar, #nav-panel, #controls-bar, #laser-cursor, #mobile-overlay { display: none !important; }
+      #print-view { display: block !important; }
+      #main-stage { display: none !important; }
+    }
+    #print-view { display: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- Precision Laser Pointer -->
+  <div id="laser-cursor"></div>
+
+  <!-- Mobile Sidebar Overlay -->
+  <div id="mobile-overlay" class="fixed inset-0 bg-black/60 z-40 hidden lg:hidden" onclick="toggleSidebar(false)"></div>
+
+  <!-- Top Command Bar -->
+  <header id="topbar" class="bento-glass sticky top-0 z-30 w-full">
+    <div class="max-w-[1600px] mx-auto px-3 sm:px-5 py-3 flex flex-wrap items-center justify-between gap-2">
+      <!-- Brand + Mobile Toggle -->
+      <div class="flex items-center gap-3">
+        <button onclick="toggleSidebar(true)" class="lg:hidden p-2 rounded-xl border border-[var(--border-subtle)] hover:border-[var(--accent)]" title="Open Dashboard">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-sm sm:text-base font-extrabold tracking-tight">بنك أسئلة تمريض الأطفال الشامل</h1>
+            <span id="unique-count-badge" class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold" style="background: var(--accent-soft); color: var(--accent);">0 Qs</span>
+          </div>
+          <p class="text-[11px] text-mut hidden sm:block">Pediatric Nursing Mastery • Bento Command Center</p>
+        </div>
+      </div>
+
+      <!-- Search + Timer -->
+      <div class="flex items-center gap-2 flex-1 max-w-md mx-2 order-3 sm:order-2 w-full sm:w-auto">
+        <div class="relative flex-1">
+          <svg class="w-4 h-4 text-mut absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+          <input id="search-input" type="text" placeholder="Search questions, drugs, signs..." oninput="applyFilters()" class="w-full pl-9 pr-3 py-1.5 rounded-xl text-xs sm:text-sm bg-[var(--bg-elevated)] border border-[var(--border-subtle)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--accent)]" />
+        </div>
+        <div id="exam-timer" class="hidden px-2.5 py-1.5 rounded-xl text-xs font-mono font-bold border border-[var(--warn)] text-[var(--warn)] bg-[var(--warn-soft)]">00:00</div>
+      </div>
+
+      <!-- Utility Controls -->
+      <div class="flex items-center gap-1.5 order-2 sm:order-3">
+        <button onclick="changeFont(-0.08)" class="px-2 py-1.5 rounded-xl text-xs font-bold bg-[var(--bg-elevated)] border border-[var(--border-subtle)] hover:border-[var(--accent)]" title="Decrease font">A-</button>
+        <button onclick="changeFont(0.08)" class="px-2 py-1.5 rounded-xl text-xs font-bold bg-[var(--bg-elevated)] border border-[var(--border-subtle)] hover:border-[var(--accent)]" title="Increase font">A+</button>
+        <button id="audio-btn" onclick="toggleAudio()" class="p-1.5 rounded-xl bg-[var(--bg-elevated)] border border-[var(--border-subtle)] hover:border-[var(--accent)]" title="Toggle Sound Feedback">🔊</button>
+        <button id="laser-btn" onclick="toggleLaser()" class="px-2 py-1.5 rounded-xl text-xs font-bold bg-[var(--bg-elevated)] border border-[var(--border-subtle)] hover:border-[var(--accent)]" title="Presentation Laser Pointer">🔴 <span class="hidden md:inline">Laser</span></button>
+        <select id="theme-select" onchange="setTheme(this.value)" class="px-2 py-1.5 rounded-xl text-xs font-semibold bg-[var(--bg-elevated)] border border-[var(--border-subtle)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--accent)]" title="Switch Theme">
+          <option value="obsidian">Obsidian Indigo</option>
+          <option value="emerald">Emerald Clinical</option>
+          <option value="midnight">Midnight Slate</option>
+          <option value="paper">Warm Paper Light</option>
+        </select>
+        <button onclick="printAnswerKey()" class="px-2 py-1.5 rounded-xl text-xs font-bold bg-[var(--bg-elevated)] border border-[var(--border-subtle)] hover:border-[var(--accent)]" title="Print / Export Answer Key">🖨️</button>
+      </div>
+    </div>
+    <!-- Thin Progress Bar -->
+    <div class="w-full h-1 bg-[var(--border-subtle)]">
+      <div id="top-progress" class="h-full transition-all duration-300" style="width: 0%; background: linear-gradient(90deg, var(--accent), var(--accent-2));"></div>
+    </div>
+  </header>
+
+  <!-- Main Responsive Split-Dashboard -->
+  <div class="max-w-[1600px] w-full mx-auto px-3 sm:px-5 py-4 flex-1 flex gap-5">
+    <!-- Sidebar / Drawer -->
+    <aside id="sidebar" class="fixed lg:static inset-y-0 left-0 z-50 w-72 lg:w-80 shrink-0 transform -translate-x-full lg:translate-x-0 transition-transform duration-250 ease-out flex flex-col gap-4 overflow-y-auto p-3 lg:p-0 bg-[var(--bg-base)] lg:bg-transparent">
+      <div class="flex items-center justify-between lg:hidden px-1">
+        <span class="font-bold text-sm">Command Center</span>
+        <button onclick="toggleSidebar(false)" class="p-1.5 rounded-lg bg-[var(--bg-elevated)]">✕</button>
+      </div>
+
+      <!-- Bento Stats + Mastery Ring -->
+      <div class="bento-card p-4 flex items-center gap-4">
+        <div class="relative w-20 h-20 shrink-0">
+          <svg class="w-20 h-20 -rotate-90" viewBox="0 0 80 80">
+            <circle cx="40" cy="40" r="33" stroke="var(--border-subtle)" stroke-width="7" fill="none"></circle>
+            <circle id="ring-progress" cx="40" cy="40" r="33" stroke="var(--accent)" stroke-width="7" stroke-linecap="round" fill="none" stroke-dasharray="207.35" stroke-dashoffset="207.35"></circle>
+          </svg>
+          <div class="absolute inset-0 flex flex-col items-center justify-center">
+            <span id="ring-pct" class="text-sm font-extrabold">0%</span>
+            <span class="text-[9px] text-mut font-semibold">MASTERY</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-2 flex-1 text-center">
+          <div class="p-2 rounded-xl bg-[var(--bg-elevated)]">
+            <div id="stat-answered" class="text-sm font-extrabold" style="color: var(--accent);">0</div>
+            <div class="text-[10px] text-mut font-semibold">Answered</div>
+          </div>
+          <div class="p-2 rounded-xl bg-[var(--bg-elevated)]">
+            <div id="stat-correct" class="text-sm font-extrabold" style="color: var(--success);">0</div>
+            <div class="text-[10px] text-mut font-semibold">Correct</div>
+          </div>
+          <div class="p-2 rounded-xl bg-[var(--bg-elevated)]">
+            <div id="stat-streak" class="text-sm font-extrabold" style="color: var(--warn);">0🔥</div>
+            <div class="text-[10px] text-mut font-semibold">Streak</div>
+          </div>
+          <div class="p-2 rounded-xl bg-[var(--bg-elevated)]">
+            <div id="stat-flagged" class="text-sm font-extrabold" style="color: var(--accent-2);">0★</div>
+            <div class="text-[10px] text-mut font-semibold">Flagged</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mode Selector -->
+      <div class="bento-card p-4">
+        <div class="text-[11px] font-bold uppercase tracking-wider text-mut mb-2.5">Study Mode</div>
+        <div class="grid grid-cols-2 gap-2" id="mode-grid">
+          <button data-mode="study" onclick="setMode('study')" class="mode-btn px-3 py-2 rounded-xl text-xs font-bold border border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]">Study Mode</button>
+          <button data-mode="exam" onclick="setMode('exam')" class="mode-btn px-3 py-2 rounded-xl text-xs font-bold border border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-[var(--text-secondary)]">Exam Sim</button>
+          <button data-mode="missed" onclick="setMode('missed')" class="mode-btn px-3 py-2 rounded-xl text-xs font-bold border border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-[var(--text-secondary)]">Missed Only</button>
+          <button data-mode="flagged" onclick="setMode('flagged')" class="mode-btn px-3 py-2 rounded-xl text-xs font-bold border border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-[var(--text-secondary)]">Flagged Only</button>
+        </div>
+
+        <div class="mt-3 pt-3 border-t border-[var(--border-subtle)] flex flex-col gap-2">
+          <label class="flex items-center justify-between text-xs cursor-pointer">
+            <span class="text-sec font-medium">Shuffle Question Order</span>
+            <input id="toggle-shuffle-q" type="checkbox" onchange="toggleShuffleQ()" class="accent-[var(--accent)] w-4 h-4 rounded" />
+          </label>
+          <label class="flex items-center justify-between text-xs cursor-pointer">
+            <span class="text-sec font-medium">Shuffle Answer Options</span>
+            <input id="toggle-shuffle-opt" type="checkbox" onchange="toggleShuffleOpt()" class="accent-[var(--accent)] w-4 h-4 rounded" />
+          </label>
+        </div>
+
+        <div id="submit-exam-wrap" class="hidden mt-3">
+          <button onclick="submitExam()" class="w-full py-2 rounded-xl text-xs font-extrabold text-white" style="background: var(--success);">Finish & Grade Exam</button>
+        </div>
+      </div>
+
+      <!-- Topic Filter Pills -->
+      <div class="bento-card p-4">
+        <div class="flex items-center justify-between mb-2.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-mut">Clinical Topics</span>
+          <button onclick="openResetModal()" class="text-[11px] font-bold text-[var(--danger)] hover:underline">Reset Progress</button>
+        </div>
+        <div id="topic-pills" class="flex flex-wrap gap-1.5"></div>
+      </div>
+    </aside>
+
+    <!-- Main Question Stage -->
+    <main id="main-stage" class="flex-1 flex flex-col gap-4 min-w-0">
+      <div id="question-card" class="bento-card p-5 sm:p-7 stage-animate">
+        <!-- Card Meta Row -->
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="q-index-badge" class="px-2.5 py-1 rounded-full text-xs font-extrabold" style="background: var(--accent-soft); color: var(--accent);">Q 1 / 1</span>
+            <span id="q-topic-badge" class="px-2.5 py-1 rounded-full text-xs font-bold bg-[var(--bg-elevated)] border border-[var(--border-subtle)] text-sec">Topic</span>
+            <span id="q-source-badge" class="px-2.5 py-1 rounded-full text-[11px] font-bold border border-[var(--accent-2)] text-[var(--accent-2)]">Source</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="hint-btn" onclick="toggleHint()" class="px-3 py-1.5 rounded-xl text-xs font-bold border border-[var(--warn)] text-[var(--warn)] bg-[var(--warn-soft)] hover:opacity-90">💡 Hint (H)</button>
+            <button id="flag-btn" onclick="toggleFlag()" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-[var(--bg-elevated)] border border-[var(--border-subtle)] hover:border-[var(--warn)]">☆ Flag</button>
+          </div>
+        </div>
+
+        <!-- Question Text -->
+        <h2 id="q-text" class="q-dynamic-size font-bold leading-relaxed mb-6">Loading questions...</h2>
+
+        <!-- Options -->
+        <div id="options-list" class="flex flex-col gap-3 mb-5"></div>
+
+        <!-- Hint Drawer -->
+        <div id="hint-box" class="hidden mb-4 p-4 rounded-2xl border-l-4 border-[var(--warn)] bg-[var(--warn-soft)] text-sm">
+          <div class="font-extrabold text-xs uppercase tracking-wider mb-1 text-[var(--warn)]">Clinical Hint</div>
+          <div id="hint-text" class="text-[var(--text-primary)] leading-relaxed"></div>
+        </div>
+
+        <!-- Rationale Drawer -->
+        <div id="rationale-box" class="hidden mb-4 p-4 rounded-2xl border-l-4 border-[var(--accent)] bg-[var(--accent-soft)] text-sm">
+          <div class="flex items-center justify-between mb-1">
+            <span class="font-extrabold text-xs uppercase tracking-wider" style="color: var(--accent);">Clinical Rationale & Pearl</span>
+            <span id="rationale-status" class="text-xs font-extrabold"></span>
+          </div>
+          <div id="rationale-text" class="text-[var(--text-primary)] leading-relaxed"></div>
+        </div>
+
+        <!-- Bottom Controls Bar -->
+        <div id="controls-bar" class="pt-4 border-t border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2 text-[11px] text-mut">
+            <span class="hidden sm:inline">Shortcuts: <strong>1–4 / A–D</strong> Answer • <strong>←/→</strong> Nav • <strong>H</strong> Hint • <strong>E</strong> Rationale • <strong>Right-Click</strong> Eliminate</span>
+            <button onclick="clearEliminations()" class="px-2.5 py-1 rounded-lg bg-[var(--bg-elevated)] border border-[var(--border-subtle)] text-sec hover:text-[var(--text-primary)]">↺ Restore Options</button>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="prevQuestion()" class="px-4 py-2 rounded-xl text-sm font-bold bg-[var(--bg-elevated)] border border-[var(--border-subtle)] hover:border-[var(--accent)]">← Prev</button>
+            <button onclick="nextQuestion()" class="px-5 py-2 rounded-xl text-sm font-extrabold text-white" style="background: var(--accent);">Next →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Exam Summary Banner (shown after finishing exam sim) -->
+      <div id="exam-summary" class="hidden bento-card p-5 border-2 border-[var(--success)]">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h3 class="text-lg font-extrabold" style="color: var(--success);">Exam Simulation Complete!</h3>
+            <p id="exam-summary-text" class="text-sm text-sec mt-1"></p>
+          </div>
+          <button onclick="setMode('missed')" class="px-4 py-2 rounded-xl text-xs font-bold text-white" style="background: var(--accent);">Review Missed Questions</button>
+        </div>
+      </div>
+
+      <!-- Question Navigator Grid -->
+      <div id="nav-panel" class="bento-card p-4">
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-mut">Question Navigator</span>
+          <div class="flex items-center gap-3 text-[10px] text-mut font-semibold">
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm inline-block" style="background: var(--success);"></span> Correct</span>
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm inline-block" style="background: var(--danger);"></span> Missed</span>
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm inline-block" style="background: var(--warn);"></span> Flagged</span>
+          </div>
+        </div>
+        <div id="nav-grid" class="grid grid-cols-8 sm:grid-cols-12 md:grid-cols-15 lg:grid-cols-16 gap-1.5 max-h-48 overflow-y-auto pr-1"></div>
+      </div>
+
+      <!-- Attribution Footer -->
+      <footer class="text-center py-4 text-sm font-bold text-sec">
+        صنع بحب <span style="color: var(--accent);">عامر الشريف</span> • Pediatric Nursing Mastery Simulator
+      </footer>
+    </main>
+  </div>
+
+  <!-- Print-Friendly Answer Key View -->
+  <div id="print-view" class="p-8 max-w-4xl mx-auto">
+    <h1 class="text-2xl font-bold mb-1">بنك أسئلة تمريض الأطفال الشامل - Answer Key</h1>
+    <p class="text-sm mb-6">صنع بحب عامر الشريف • Pediatric Nursing Mastery</p>
+    <div id="print-list" class="space-y-4"></div>
+  </div>
+
+  <!-- Custom Reset Confirmation Modal (No confirm() used) -->
+  <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
+    <div class="bento-card max-w-sm w-full p-6 text-center">
+      <h3 class="text-lg font-extrabold mb-2">Reset All Progress?</h3>
+      <p class="text-sm text-sec mb-5">This will clear your saved answers, mastery score, streak, and bookmarked questions.</p>
+      <div class="flex gap-3 justify-center">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl text-sm font-bold bg-[var(--bg-elevated)] border border-[var(--border-subtle)]">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-xl text-sm font-bold text-white" style="background: var(--danger);">Yes, Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // DEDUPLICATED COMPREHENSIVE PEDIATRIC NURSING QUESTION BANK (165+ MCQs)
+    // Covering all 13 sections from:
+    // UQU 44, Secret Agent, Belal (Final B), Midterm 43, Thamer Review (NUR45)
+    // =========================================================================
+    const QUESTIONS = [
+      // 1. PROBLEMS OF THE NEWBORN & HOSPITALIZATION
+      { topic: "Newborn", source: "UQU 44", q: "Which reaction is a toddler most likely to show during hospitalization without adequate preparation?", opts: ["Punishment", "Bed wetting (regression)", "Loss of parental love", "Loss of peer-group contact"], ans: 1, hint: "Toddlers respond to stress by going back to earlier developmental habits.", rat: "Toddlers commonly show regression such as bed wetting (enuresis) or thumb sucking during hospitalization. Preschoolers fear punishment, and adolescents fear loss of peer contact and threats to body image." },
+      { topic: "Newborn", source: "Midterm 43", q: "Which reaction is an adolescent most likely to experience during hospitalization without adequate preparation?", opts: ["Punishment", "Threat to self-image / body image", "Loss of parental love", "Stranger anxiety"], ans: 1, hint: "Think about what is most sensitive during the teen years.", rat: "Adolescents are highly sensitive to body/self-image changes, privacy, independence, and separation from their peer group." },
+      { topic: "Newborn", source: "Midterm 43", q: "Which nursing intervention is MOST appropriate to minimize the stress of hospitalization for a child?", opts: ["Focus care solely on the patient", "Isolate the child from siblings", "Encourage contact with older children only", "Practice family-centered care and frequent family visits"], ans: 3, hint: "Keeping the child connected to loved ones reduces anxiety.", rat: "Family-centered care and frequent family visits are the gold standard for minimizing separation anxiety and hospitalization stress." },
+      { topic: "Newborn", source: "Midterm 43", q: "According to the American Academy of Pediatrics, what is recommended regarding infant nutrition?", opts: ["Start formula feeding in the 4th month", "Exclusive breastfeeding until the 6th month", "Exclusive breastfeeding until the 3rd month", "Shift from breast milk to cow's milk after 6 months"], ans: 1, hint: "No solids or cow's milk are needed for the first half year.", rat: "Exclusive breastfeeding is recommended for the first 6 months of life. Cow's milk should be avoided until 12 months of age." },
+      { topic: "Newborn", source: "Midterm 43", q: "Which statement by mothers indicates a correct understanding of weaning?", opts: ["Only one solid food is introduced every 5 to 7 days", "Gradual introduction of solid food starting with meat", "Shift from breast milk to cow's milk after 6th month", "Weaning is a one-time process regardless of readiness"], ans: 0, hint: "Spacing out new foods helps detect allergies.", rat: "Introduce one single new solid food every 5–7 days so any allergic reaction can be easily identified." },
+      { topic: "Newborn", source: "UQU 44", q: "A nurse is educating mothers planning to wean their babies after 6 months. Which food is safest to introduce?", opts: ["Well-cooked vegetables", "Fruit juice only", "Honey", "Whole nuts"], ans: 0, hint: "Eliminate the botulism risk and choking hazard.", rat: "Well-cooked, mashed vegetables are safe first foods. Honey is strictly avoided before 12 months (botulism risk) and whole nuts are a choking hazard." },
+      { topic: "Newborn", source: "Midterm 43", q: "What does proper 'latching on' during breastfeeding mean?", opts: ["Baby's lips turned outward against the breast", "Baby turning head away from the breast", "Pulling the nipple out abruptly", "Baby's chin, not the nose, touching away from breast"], ans: 0, hint: "Good latch creates a flanged, fish-like seal.", rat: "Proper latching on means the infant's lips are flanged outward against the breast and areola, ensuring effective milk transfer without nipple trauma." },
+      { topic: "Newborn", source: "Midterm 43", q: "A neonate is diagnosed with caput succedaneum. Which statement is correct?", opts: ["It usually resolves in 3–6 weeks", "It does not cross the cranial suture line", "It is edematous tissue over the presenting scalp", "It is a blood collection between skull and periosteum"], ans: 2, hint: "Remember the 'C' rule: Caput Crosses sutures.", rat: "Caput succedaneum is generalized scalp edema that crosses suture lines and resolves within days. Cephalohematoma is blood beneath the periosteum, does NOT cross sutures, and resolves in 3–6 weeks." },
+      { topic: "Newborn", source: "Midterm 43", q: "When does a cephalohematoma typically appear in a newborn delivered by forceps?", opts: ["On the 2nd or 3rd day of life", "Always completely present at birth", "Develops on the 7th day", "Large at birth and disappears within 24 hours"], ans: 0, hint: "Bleeding beneath the periosteum accumulates slowly.", rat: "Cephalohematoma typically appears on the 2nd or 3rd day of life as blood accumulates between the skull bone and periosteum; it does not cross suture lines." },
+      { topic: "Newborn", source: "Thamer Review", q: "A newborn who received antibiotics has white adherent patches on the tongue and cheeks that bleed when wiped. What is the likely cause?", opts: ["Oral thrush caused by a virus", "Oral thrush caused by Candida albicans", "Milk curds that wipe off easily", "Erythema toxicum neonatorum"], ans: 1, hint: "Antibiotics disrupt normal oral flora, allowing fungal overgrowth.", rat: "Oral candidiasis (thrush) is caused by the fungus Candida albicans. Unlike milk curds, thrush patches stick tightly and bleed if scraped." },
+      { topic: "Newborn", source: "Thamer Review", q: "Which instruction should the nurse give the mother of an infant with oral thrush (candidiasis)?", opts: ["Rinse mouth with plain water after feeds before meds; boil nipples/bottles 5 min", "Apply medication first, then rinse with water", "Rinse mouth with plain water after feeds before meds; boil nipples/bottles 20 min", "Scrub patches off before each feed"], ans: 2, hint: "How long must bottles and nipples be boiled to kill fungal spores?", rat: "Rinse mouth with plain water after each feed before applying antifungal medication, boil reusable nipples/bottles/pacifiers for at least 20 minutes, and continue therapy 1 week past clearing." },
+      { topic: "Newborn", source: "Thamer Review", q: "Which statement correctly describes the difference between microcephaly and craniostenosis?", opts: ["Microcephaly is early closure of sutures; craniostenosis is a small head", "Microcephaly is a small head; craniostenosis is early closure of sutures", "Microcephaly is an enlarged head; craniostenosis is a small head", "Both mean early closure of sutures"], ans: 1, hint: "Micro = small; sten- = narrowing/fusion.", rat: "Microcephaly is a smaller-than-normal head size (autosomal disorder or Down syndrome). Craniostenosis is premature closure of one or more cranial sutures at birth." },
+      { topic: "Newborn", source: "Thamer Review", q: "A nurse notes Mongolian blue spots on a newborn's gluteal region. What is the appropriate nursing action?", opts: ["Refer immediately for laser removal", "Apply topical steroid medication", "Treat as a birth injury and observe for infection", "No therapy is needed; reassure parents of their benign nature and document"], ans: 3, hint: "These are common benign birthmarks in darker-skinned infants.", rat: "Mongolian spots are benign hyperpigmented birthmarks. Reassure parents and document accurately so they are not mistaken for bruising or abuse." },
+      { topic: "Newborn", source: "Thamer Review", q: "A mother is worried about a harmless rash (erythema toxicum neonatorum) on day 2 of life. What should the nurse tell her?", opts: ["It is benign and temporary; no treatment is needed", "It is benign; apply topical steroid cream", "It lasts about 2 months; no treatment needed", "It is a viral infection requiring acyclovir"], ans: 0, hint: "Also called 'flea-bite dermatitis' of the newborn.", rat: "Erythema toxicum neonatorum is a benign, self-limiting rash appearing in the first 2 days and resolving in 5–7 days without treatment." },
+      { topic: "Newborn", source: "Thamer Review", q: "A newborn has forceps-related erythema and abrasions (soft tissue injury). Which nursing care is appropriate?", opts: ["Assess and record; apply warm compresses; reassure parents", "Assess; keep aseptic; delay explanation until discharge", "Assess and record; keep area aseptic; explain and reassure parents", "Cover with a tight dressing; omit documentation"], ans: 2, hint: "Infection prevention + accurate documentation + parent support.", rat: "Nursing care for soft tissue birth injuries includes accurate written description (location, color, size, shape), maintaining asepsis to prevent infection, and explaining/reassuring parents." },
+
+      // 2. HIGH-RISK NEONATES
+      { topic: "High-Risk Neonates", source: "Midterm 43", q: "A newborn weighs 1400 g immediately post-delivery (or 1200 g in review). What is the correct classification?", opts: ["Normal birth weight", "Low birth weight (LBW)", "Very low birth weight (VLBW)", "Extremely low birth weight (ELBW)"], ans: 2, hint: "VLBW is defined as less than 1500 g.", rat: "Birth weight classifications: LBW < 2500 g; VLBW < 1500 g (1200 g & 1400 g); ELBW < 1000 g." },
+      { topic: "High-Risk Neonates", source: "Thamer Review", q: "A newborn whose birth weight falls below the 10th percentile on the growth chart is classified as:", opts: ["SGA (Small for gestational age)", "AGA (Appropriate for gestational age)", "LGA (Large for gestational age)", "Preterm"], ans: 0, hint: "Below the 10th percentile = Small.", rat: "SGA < 10th percentile; AGA = 10th–90th percentile; LGA > 90th percentile." },
+      { topic: "High-Risk Neonates", source: "Midterm 43", q: "On a growth chart, a Large for Gestational Age (LGA) infant falls into which category?", opts: ["Above the 90th percentile", "Below the 50th percentile", "Above the 10th percentile", "Below the 5th percentile"], ans: 0, hint: "LGA is the top 10% of weight for gestational age.", rat: "LGA infants plot above the 90th percentile for gestational age." },
+      { topic: "High-Risk Neonates", source: "Thamer Review", q: "A preterm infant with low weight is at greatest risk for which problem specifically related to small size?", opts: ["Apnea and RDS", "Hypoglycemia", "Temperature instability (hypothermia)", "Intracranial hemorrhage"], ans: 2, hint: "Preterms lack brown fat and have a large surface-area-to-weight ratio.", rat: "Temperature instability (hypothermia, axillary temp < 36.3°C) is closely linked to low birth weight and lack of subcutaneous/brown fat." },
+      { topic: "High-Risk Neonates", source: "Midterm 43", q: "How is surfactant replacement therapy administered to a preterm infant with Respiratory Distress Syndrome (RDS)?", opts: ["Subcutaneous injection", "Intravenous injection", "Through the endotracheal (ET) tube", "Intramuscular injection"], ans: 2, hint: "It needs to act directly on the alveoli.", rat: "Exogenous surfactant is instilled directly into the endotracheal tube to reduce alveolar surface tension and keep alveoli open." },
+      { topic: "High-Risk Neonates", source: "Midterm 43", q: "A newborn with hyperbilirubinemia is receiving phototherapy. Which nursing action is correct?", opts: ["Apply lotion to the skin before phototherapy", "Remove the newborn every 4 hours", "Cover the newborn's eyes and genital area", "Dress the newborn completely during therapy"], ans: 2, hint: "Protect sensitive organs while exposing skin.", rat: "Cover eyes (prevent retinal injury) and genital area during phototherapy. Do NOT apply lotions/oils (risk of burns). Expose maximum skin." },
+      { topic: "High-Risk Neonates", source: "UQU 44", q: "A baby is admitted to the NICU with a post-term complication. Which assessment finding is expected?", opts: ["Abundant lanugo", "Meconium aspiration", "Prominent clitoris", "Flat breast tissue"], ans: 1, hint: "Post-term hypoxia relaxes the anal sphincter in utero.", rat: "Post-term infants (>42 weeks) are at risk for meconium aspiration syndrome. Abundant lanugo and flat breast tissue are preterm signs." },
+      { topic: "High-Risk Neonates", source: "Thamer Review", q: "A newborn becomes jaundiced during the FIRST 24 hours of life. Which type should the nurse suspect?", opts: ["Physiologic jaundice", "Breastfeeding-associated jaundice", "Breast milk jaundice", "Hemolytic disease (pathologic jaundice)"], ans: 3, hint: "Jaundice on day 1 is never physiologic.", rat: "Jaundice in the first 24 hours is pathologic (hemolytic disease / Rh or ABO incompatibility). Physiologic jaundice appears after 24 hours (days 2–3)." },
+      { topic: "High-Risk Neonates", source: "Midterm 43", q: "When does physiologic jaundice typically develop in a newborn?", opts: ["Within the first 24 hours of life", "After the first 24 hours of life", "At 2 weeks of age", "Immediately at delivery"], ans: 1, hint: "Contrast with pathologic jaundice (< 24h).", rat: "Physiologic jaundice develops AFTER the first 24 hours of life due to immature liver conjugation." },
+      { topic: "High-Risk Neonates", source: "Midterm 43", q: "A newborn has a documented subgaleal hemorrhage. What should the nurse expect to note on assessment?", opts: ["A boggy, fluctuant mass", "A suture split greater than 1 cm", "A hard, rigid suture line", "Normal head circumference"], ans: 0, hint: "Blood accumulates in the loose tissue beneath the galea aponeurotica.", rat: "Subgaleal hemorrhage presents as a boggy, fluctuant mass that can expand rapidly and cause hypovolemic shock." },
+      { topic: "High-Risk Neonates", source: "Thamer Review", q: "When does early-onset neonatal sepsis start, and how is it acquired?", opts: ["Before 72 hours, from the mother at birth", "After 72 hours, from the hospital", "Before 72 hours, from the hospital", "After 72 hours, from the mother at birth"], ans: 0, hint: "Early onset = < 72 hours (vertical transmission).", rat: "Early-onset sepsis begins before 72 hours of life (often detected in the first 24h) and is acquired from the mother during birth. Late-onset is > 72 hours." },
+
+      // 3. RESPIRATORY DYSFUNCTION
+      { topic: "Respiratory", source: "UQU 44", q: "Which anatomical structure is most significant in the development of otitis media in children?", opts: ["Nasopharynx", "Eustachian tube", "External ear canal", "Tympanic membrane"], ans: 1, hint: "Shorter, wider, and more horizontal in young children.", rat: "Children have shorter, wider, and straighter Eustachian tubes, allowing fluid and bacteria to easily enter the middle ear." },
+      { topic: "Respiratory", source: "Thamer Review", q: "A mother asks why her toddler with a cold has fluid in the middle ear. What is the best explanation?", opts: ["Eustachian tube is blocked by enlarged palatine tonsils", "Eustachian tube is blocked by edema", "Eustachian tube is blocked by thick earwax", "Tympanic membrane ruptures first"], ans: 1, hint: "URI inflammation narrows the drainage tube.", rat: "Edema from URIs, allergic rhinitis, or hypertrophic adenoids blocks the Eustachian tube, trapping purulent fluid in the middle ear." },
+      { topic: "Respiratory", source: "Thamer Review", q: "How should a mother bottle-feed her infant with recurrent otitis media to reduce ear infections?", opts: ["Hold upright; prop the bottle", "Feed supine; never prop the bottle", "Hold upright; never prop the bottle", "Feed supine; prop the bottle"], ans: 2, hint: "Gravity prevents milk from pooling into the Eustachian tube.", rat: "Always hold the infant upright while feeding and never prop the bottle to prevent milk pooling in the pharynx and middle ear." },
+      { topic: "Respiratory", source: "Thamer Review", q: "Which functional complication should the nurse anticipate in a child with untreated otitis media?", opts: ["Meniere disease", "Otosclerosis", "Visual loss", "Hearing loss"], ans: 3, hint: "Chronic fluid in the middle ear dampens sound transmission.", rat: "Untreated otitis media can cause conductive hearing loss and structural issues like tympanic membrane perforation." },
+      { topic: "Respiratory", source: "Midterm 43", q: "Which is a common structural complication of acute otitis media?", opts: ["Eardrum (tympanic membrane) perforation", "Substernal retraction", "Airway obstruction", "Rhinorrhea"], ans: 0, hint: "Building pressure behind the drum can rupture it.", rat: "Increased pressure from purulent fluid in the middle ear can cause tympanic membrane perforation." },
+      { topic: "Respiratory", source: "Secret Agent", q: "Which instruction should the nurse include for parents of a boy with otitis media?", opts: ["Place the child supine to bottle-feed", "Give amoxicillin on an empty stomach", "Clean inside ear canals with cotton swabs", "Avoid contact with people who have URIs"], ans: 3, hint: "Upper respiratory infections trigger otitis media.", rat: "Avoid contact with individuals who have upper respiratory tract infections (URIs) to prevent recurrent episodes." },
+      { topic: "Respiratory", source: "UQU 44", q: "A nurse is assessing a toddler with tonsillitis. Which signs are MOST concerning?", opts: ["Anxiety and irritability", "Mild and dry cough", "Fear and irritability", "Difficulty swallowing and breathing"], ans: 3, hint: "Always prioritize ABCs (Airway & Breathing).", rat: "Difficulty swallowing (dysphagia) and breathing indicate severe edema and potential airway obstruction—the top priority." },
+      { topic: "Respiratory", source: "Secret Agent", q: "During post-tonsillectomy assessment, which observation is of MOST concern to the nurse?", opts: ["Elevated HR and BP", "Complaints of sore throat", "Refusing solid foods", "Excessive/frequent swallowing"], ans: 3, hint: "What reflex occurs if blood is trickling down the throat?", rat: "Excessive or frequent swallowing is the earliest classic sign of postoperative hemorrhage (swallowing blood)." },
+      { topic: "Respiratory", source: "Midterm 43", q: "Which nursing action should be performed for a child after a tonsillectomy?", opts: ["Encourage frequent coughing", "Apply a hot collar around the neck", "Avoid fluids with a red or brown color", "Encourage blowing the nose"], ans: 2, hint: "Certain colors can mimic or mask blood in emesis.", rat: "Avoid red or brown fluids after tonsillectomy so they are not confused with blood. Also avoid coughing, straws, and blowing the nose." },
+      { topic: "Respiratory", source: "UQU 44", q: "A child is admitted with acute epiglottitis. Which action MUST the nurse avoid?", opts: ["Putting a tongue blade in the mouth", "Keeping the child calm", "Having airway equipment ready", "Giving humidified oxygen"], ans: 0, hint: "Throat stimulation can trigger sudden complete airway closure.", rat: "NEVER insert a tongue blade or inspect the throat in suspected epiglottitis; it can cause laryngospasm and complete airway obstruction." },
+      { topic: "Respiratory", source: "Midterm 43", q: "Which organism is the most common classic cause of acute epiglottitis?", opts: ["Rotavirus", "Influenza virus", "Respiratory syncytial virus (RSV)", "Haemophilus influenzae type B (Hib)"], ans: 3, hint: "Prevented largely by the Hib vaccine.", rat: "Haemophilus influenzae type B (Hib) is the classic causative organism of acute epiglottitis." },
+      { topic: "Respiratory", source: "Midterm 43", q: "A child has inspiratory stridor with a barking or brassy cough. Which condition is most likely?", opts: ["Croup (Laryngotracheobronchitis)", "Otitis media", "Tonsillitis", "Pneumonia"], ans: 0, hint: "Think of a seal-like barking cough.", rat: "Croup (LTB) presents with inspiratory stridor, hoarseness, and a barking/brassy cough. Treated with cool mist and calm environment." },
+      { topic: "Respiratory", source: "Midterm 43", q: "Which therapeutic management should the nurse provide for a child with acute laryngotracheobronchitis (croup)?", opts: ["Start IM antibiotics immediately", "Encourage vigorous activity", "Provide hot mist with a face mask", "Provide cool-temperature / cool mist therapy"], ans: 3, hint: "Cool air shrinks swollen airway mucosa.", rat: "Cool-temperature mist therapy helps reduce subglottic airway edema and eases breathing in croup." },
+      { topic: "Respiratory", source: "Thamer Review", q: "A 3-year-old has bacterial pneumonia (most commonly S. pneumoniae). Which drug is first-line treatment?", opts: ["Erythromycin", "Amoxicillin (90 mg/kg/day)", "Ceftriaxone IM", "Azithromycin"], ans: 1, hint: "High-dose penicillin derivative.", rat: "Streptococcus pneumoniae is the most common cause of community-acquired bacterial pneumonia; high-dose Amoxicillin (90 mg/kg/day) is first-line." },
+      { topic: "Respiratory", source: "Secret Agent", q: "A 7-month-old baby has low-grade fever, nasal congestion, and mild cough (bronchiolitis). What should nursing care include?", opts: ["Strict bedrest", "Avoiding all family members", "Instilling saline nose drops and bulb suctioning", "Keeping head of bed flat"], ans: 2, hint: "Infants are obligate nose breathers.", rat: "Saline nose drops followed by gentle bulb suctioning clears nasal secretions and eases feeding and breathing." },
+      { topic: "Respiratory", source: "Secret Agent", q: "A 14-year-old girl arrives in a severe, prolonged asthma attack unresponsive to usual treatment. What is this called?", opts: ["Status asthmaticus", "Reactive airway disease", "Intrinsic asthma", "Extrinsic asthma"], ans: 0, hint: "A continuous, life-threatening emergency state.", rat: "Status asthmaticus is an acute, severe asthma exacerbation unresponsive to usual bronchodilator therapy—an emergency requiring ICU care." },
+      { topic: "Respiratory", source: "Secret Agent", q: "Parents of a child with asthma make the following statements. Which indicates a NEED for further teaching?", opts: ["He should increase fluids to thin secretions", "We'll make sure he avoids exercise to prevent attacks", "Use bronchodilator before steroid inhaler", "Identify what triggers his attacks"], ans: 1, hint: "Look for unnecessary activity restriction.", rat: "Children with asthma should NOT avoid exercise; it is encouraged with proper control (e.g., pre-treating with a bronchodilator)." },
+      { topic: "Respiratory", source: "Secret Agent", q: "Which action by a client using a respiratory inhaler (MDI) indicates a need for further teaching?", opts: ["Shakes the inhaler well before use", "Presses canister as he breathes in", "Inhales the mist and quickly exhales", "Waits 1–2 minutes between puffs"], ans: 2, hint: "Medication needs time to settle in the airways.", rat: "After inhaling the mist, the client should hold their breath for ~10 seconds—not quickly exhale." },
+      { topic: "Respiratory", source: "Secret Agent", q: "What is the primary action of aminophylline (theophylline) prescribed for acute bronchitis?", opts: ["Promote expectoration", "Suppress the cough", "Relax smooth muscles of the bronchial airway", "Prevent infection"], ans: 2, hint: "It is a bronchodilator.", rat: "Aminophylline relaxes bronchial smooth muscle to dilate airways and improve airflow." },
+      { topic: "Respiratory", source: "Secret Agent", q: "A client receives isoetharine hydrochloride (Bronkosol) via nebulizer. Which side effect should the nurse monitor for?", opts: ["Constipation", "Diarrhea", "Bradycardia", "Tachycardia"], ans: 3, hint: "Beta-agonists stimulate the heart rate.", rat: "Beta-agonist bronchodilators like Bronkosol commonly cause tachycardia, tremors, and palpitations." },
+      { topic: "Respiratory", source: "Secret Agent", q: "Which infant is LEAST probable to develop Sudden Infant Death Syndrome (SIDS)?", opts: ["Premature infant", "Sibling of a baby who died of SIDS", "Baby with prenatal drug exposure", "Baby who sleeps on his back"], ans: 3, hint: "Look for the protective safe-sleep habit.", rat: "Supine sleeping ('Back to Sleep') is the #1 protective factor against SIDS." },
+      { topic: "Respiratory", source: "Secret Agent", q: "A 3-year-old arrives coughing and gagging after eating carrots. Which test confirms aspiration?", opts: ["Chest x-ray", "Bronchoscopy", "ABG", "Sputum culture"], ans: 1, hint: "Direct airway visualization and removal.", rat: "Bronchoscopy is definitive for diagnosing and removing aspirated foreign bodies (especially radiolucent food like carrots)." },
+      { topic: "Respiratory", source: "Midterm 43", q: "Which assessment signs alert the nurse to Respiratory Distress Syndrome (RDS) in a preterm newborn?", opts: ["Acrocyanosis and grunting", "Tachypnea and retractions", "Barrel chest with grunting", "Bradypnea and retractions"], ans: 1, hint: "Fast breathing and pulling in of chest muscles.", rat: "Preterm RDS presents with tachypnea, substernal/intercostal retractions, grunting, and nasal flaring." },
+
+      // 4. GASTROINTESTINAL DISORDERS
+      { topic: "GI", source: "UQU 44", q: "A 3-year-old has deficient protein intake despite adequate calories. Which disorder is this?", opts: ["Marasmus", "Kwashiorkor", "Anorexia nervosa", "Rickets"], ans: 1, hint: "Low protein → low albumin → edema/ascites.", rat: "Kwashiorkor is a primary protein deficiency with adequate calories (causes edema and prominent abdomen)." },
+      { topic: "GI", source: "Thamer Review", q: "A child has a general deficiency of BOTH calories and protein with severe wasting. Which condition is this?", opts: ["Kwashiorkor", "Failure to thrive", "Celiac disease", "Marasmus"], ans: 3, hint: "Gradual wasting of subcutaneous fat.", rat: "Marasmus is severe deficiency of both calories and protein, causing tissue wasting and loss of subcutaneous fat." },
+      { topic: "GI", source: "Midterm 43", q: "What is the common complication of severe acute malnutrition in children?", opts: ["Delayed teething", "Delayed walking", "Impaired ability to thrive", "Impaired immune response"], ans: 3, hint: "Increases susceptibility to life-threatening infections.", rat: "Severe acute malnutrition severely impairs the immune response, making children vulnerable to infections." },
+      { topic: "GI", source: "Midterm 43", q: "Which system failure related to refeeding syndrome might cause death in a child with protein-energy malnutrition?", opts: ["Cardiac failure", "Neurologic failure", "Muscular failure", "Renal failure"], ans: 0, hint: "Rapid fluid/electrolyte shifts overload the heart.", rat: "Refeeding syndrome causes severe electrolyte shifts and fluid overload that can lead to fatal cardiac failure." },
+      { topic: "GI", source: "Midterm 43", q: "Increased stool frequency and water content lasting more than 14 days is defined as:", opts: ["Acute diarrhea", "Chronic diarrhea", "Marasmic kwashiorkor", "Irritable bowel syndrome"], ans: 1, hint: "The cutoff between acute and chronic is 2 weeks.", rat: "Chronic diarrhea is defined as lasting more than 14 days." },
+      { topic: "GI", source: "Thamer Review", q: "What is the most important cause of acute gastroenteritis in children?", opts: ["Infection (viral/bacterial/parasitic)", "Food allergy", "Lactose intolerance", "Antibiotic therapy"], ans: 0, hint: "Rotavirus and norovirus are top culprits.", rat: "Infection—viral (rotavirus, norovirus), bacterial, or parasitic—is the leading cause of acute gastroenteritis." },
+      { topic: "GI", source: "Thamer Review", q: "Which education should the nurse give to prevent gastroenteritis?", opts: ["Hand washing only; any water is safe", "Proper hand hygiene and safe food and water", "Safe water only; hand washing not needed", "Give prophylactic antibiotics"], ans: 1, hint: "Breaks the fecal-oral transmission cycle.", rat: "Proper hand hygiene combined with safe water and careful food preparation prevents gastroenteritis." },
+      { topic: "GI", source: "UQU 44", q: "A 6-year-old with severe diarrhea and dehydration is admitted. Which nursing diagnosis is MOST appropriate?", opts: ["Impaired skin integrity", "Fluid volume deficit", "Disturbed body image", "Social isolation"], ans: 1, hint: "Greatest immediate physiologic risk.", rat: "Fluid volume deficit is the priority nursing diagnosis for severe diarrhea and dehydration." },
+      { topic: "GI", source: "Secret Agent", q: "Which is the greatest threat to life as a result of severe dehydration in children?", opts: ["Oliguria", "Hypovolemic shock", "Arrhythmia", "Hypotension"], ans: 1, hint: "Inadequate circulating volume collapses tissue perfusion.", rat: "Shock (hypovolemic shock) is the greatest immediate threat to life in pediatric dehydration." },
+      { topic: "GI", source: "Secret Agent", q: "A 5-year-old boy is weakly crying and diagnosed with moderate dehydration. Which sign reflects moderate dehydration?", opts: ["Normal tears", "Decreased tears", "Increased tears", "Absent tears"], ans: 1, hint: "Mild = normal; Moderate = decreased; Severe = absent.", rat: "Decreased tears indicates moderate dehydration; absent tears indicates severe dehydration." },
+      { topic: "GI", source: "Secret Agent", q: "What is the correct amount of oral rehydration solution (ORS) for mild dehydration in a 3-year-old?", opts: ["50 mL/kg", "100 mL/kg", "150 mL/kg", "200 mL/kg"], ans: 0, hint: "Mild = 50; Moderate = 100.", rat: "Oral rehydration for mild dehydration is 50 mL/kg over 4 hours (100 mL/kg for moderate)." },
+      { topic: "GI", source: "Secret Agent", q: "After dehydration management, which sign reflects over-hydration?", opts: ["Cough", "Oliguria", "Sunken eyes", "Depressed fontanel"], ans: 0, hint: "Excess fluid backs up into the lungs.", rat: "A cough (from pulmonary fluid overload) indicates over-hydration; the other options are signs of dehydration." },
+      { topic: "GI", source: "Secret Agent", q: "A lethargic 3-year-old with cap refill of 4 seconds and poor skin turgor needs immediate IV resuscitation. Which fluid bolus is expected?", opts: ["Oral fluid only", "450 mL D5W", "500 mL 0.9% normal saline", "1000 mL D5W"], ans: 2, hint: "Use isotonic crystalloid for shock resuscitation.", rat: "Severe dehydration requires an isotonic IV fluid bolus such as 0.9% normal saline (never dextrose alone)." },
+      { topic: "GI", source: "Secret Agent", q: "Why are infants at greater risk for fluid and electrolyte imbalances than older children?", opts: ["Lower metabolic rate", "Decreased body surface area", "Immature kidney functioning", "Decreased extracellular fluid exchange"], ans: 2, hint: "Infants cannot concentrate urine well yet.", rat: "Immature kidneys, higher metabolic rate, greater body surface area, and rapid ECF turnover all increase infant dehydration risk." },
+      { topic: "GI", source: "Thamer Review", q: "Which clinical findings should the nurse expect in a preterm newborn with necrotizing enterocolitis (NEC)?", opts: ["Projectile vomiting and olive-shaped mass", "Currant-jelly stool and sausage-shaped mass", "Delayed meconium and ribbon-like stool", "Distended abdomen, gastric residuals, bloody stool"], ans: 3, hint: "Prematurity is the #1 risk factor for NEC.", rat: "NEC classically presents with abdominal distention, increased gastric residuals, bilious vomiting, and bloody stools." },
+      { topic: "GI", source: "UQU 44", q: "Which is a common cause of chronic diarrhea (>14 days) in children?", opts: ["Appendicitis", "Celiac disease", "Otitis media", "Tonsillitis"], ans: 1, hint: "Gluten malabsorption disorder.", rat: "Celiac disease causes chronic malabsorption and diarrhea in children." },
+      { topic: "GI", source: "Midterm 43", q: "Which of the following is an inflammatory bowel disease (IBD) that causes chronic diarrhea?", opts: ["Celiac disease", "Ulcerative colitis", "Lactose intolerance", "Short bowel syndrome"], ans: 1, hint: "Autoimmune inflammation of the colon.", rat: "Ulcerative colitis is an inflammatory bowel disease (IBD)." },
+      { topic: "GI", source: "Midterm 43", q: "Which sign of dehydration should a mother monitor at home in a child with diarrhea?", opts: ["Feeling energetic", "Warm hands or feet", "Wet lips and tongue", "Decreased number of wet diapers"], ans: 3, hint: "Less urine output is a key home warning sign.", rat: "Decreased number of wet diapers (oliguria) is a reliable indicator of dehydration parents can easily track at home." },
+
+      // 5. CARDIOVASCULAR DYSFUNCTION
+      { topic: "Cardiac", source: "Thamer Review", q: "Which statement correctly defines heart failure in children?", opts: ["Failure of the lungs to oxygenate blood", "An abnormal opening between heart chambers", "The heart cannot pump enough blood to meet metabolic demands", "Inflammation of the heart after strep infection"], ans: 2, hint: "It is a pumping failure.", rat: "Heart failure is the inability of the heart to pump adequate blood to the systemic circulation to meet the body's metabolic needs." },
+      { topic: "Cardiac", source: "Belal", q: "Which clinical finding is a manifestation of IMPAIRED MYOCARDIAL FUNCTION in heart failure?", opts: ["Hepatomegaly", "Orthopnea", "Inappropriate sweating", "Flaring nares"], ans: 2, hint: "Sympathetic nervous system compensation.", rat: "Inappropriate sweating, tachycardia, and pale/cool extremities indicate impaired myocardial function." },
+      { topic: "Cardiac", source: "Belal", q: "Flaring nares and retractions in an infant with heart failure are classified under:", opts: ["Systemic venous congestion", "Pulmonary congestion", "Impaired myocardial function", "Digoxin toxicity"], ans: 1, hint: "Fluid backing up into the lungs.", rat: "Tachypnea, retractions, flaring nares, and orthopnea are classic signs of pulmonary congestion." },
+      { topic: "Cardiac", source: "Belal", q: "Which clinical finding specifically indicates SYSTEMIC venous congestion?", opts: ["Periorbital edema / neck vein distention", "Wheezing", "Cardiomegaly", "Narrow pulse pressure"], ans: 0, hint: "Fluid backing up into the body tissues.", rat: "Systemic venous congestion causes periorbital/peripheral edema, hepatomegaly, ascites, weight gain, and neck vein distention (JVD)." },
+      { topic: "Cardiac", source: "Belal", q: "Which group of medications is primarily used to REDUCE AFTERLOAD in heart failure?", opts: ["ACE inhibitors (captopril, enalapril, lisinopril)", "Loop diuretics", "Digitalis glycosides", "Potassium supplements"], ans: 0, hint: "They relax systemic blood vessels.", rat: "ACE inhibitors (captopril, enalapril, lisinopril) decrease vascular resistance (afterload) to ease the heart's workload." },
+      { topic: "Cardiac", source: "Belal", q: "When administering ACE inhibitors (like enalapril or captopril), what is the nurse's PRIORITY assessment?", opts: ["Monitoring for weight gain", "Monitoring blood pressure before and after the dose", "Checking peripheral edema", "Auscultating bowel sounds"], ans: 1, hint: "Major side effect is hypotension.", rat: "Hypotension is the principal side effect of ACE inhibitors; always check BP before and after administering." },
+      { topic: "Cardiac", source: "Belal", q: "Which drug is a POTASSIUM-SPARING diuretic used in heart failure?", opts: ["Furosemide (Lasix)", "Chlorothiazide (Diuril)", "Spironolactone (Aldactone)", "Captopril (Capoten)"], ans: 2, hint: "'S' in Spironolactone = Spares potassium.", rat: "Spironolactone spares potassium, whereas furosemide and chlorothiazide are potassium-losing diuretics." },
+      { topic: "Cardiac", source: "Belal", q: "Which foods should the nurse encourage for a child taking a potassium-LOSING diuretic (e.g., furosemide)?", opts: ["Red meat and dairy", "Bananas, oranges, and leafy vegetables", "White bread and pasta", "Apples and pears"], ans: 1, hint: "Classic potassium-rich fruits and greens.", rat: "Bananas, oranges, legumes, and leafy green vegetables help replace potassium lost through loop/thiazide diuretics." },
+      { topic: "Cardiac", source: "Belal", q: "What is the primary therapeutic action of Digoxin (Lanoxin)?", opts: ["Reduce afterload", "Improve myocardial contractility", "Promote fluid excretion", "Decrease heart rate only"], ans: 1, hint: "Makes each heartbeat stronger.", rat: "Digoxin is a cardiac glycoside that increases myocardial contractility and improves cardiac output." },
+      { topic: "Cardiac", source: "Belal", q: "Before administering digoxin to an infant, hold the dose if the apical pulse is below:", opts: ["60 beats/min", "70 beats/min", "80 beats/min", "90 to 110 beats/min"], ans: 3, hint: "Infants have a higher cutoff than older children (70 bpm).", rat: "Hold digoxin if apical pulse < 90–110 bpm in infants/young children, or < 70 bpm in older children." },
+      { topic: "Cardiac", source: "Belal", q: "Why is the apical pulse counted for 1 full minute instead of the radial pulse before giving digoxin?", opts: ["Radial pulses are too fast", "A pulse deficit may be present", "It is standard for all meds", "To assess blood pressure"], ans: 1, hint: "Radial pulse can miss weak beats.", rat: "A pulse deficit (radial rate lower than apical rate) may occur with decreased cardiac output." },
+      { topic: "Cardiac", source: "Thamer Review", q: "Which classic pair of findings suggests Digoxin toxicity in a child?", opts: ["Tachycardia and vomiting", "Bradycardia and diarrhea", "Bradycardia and vomiting", "Hypotension and rash"], ans: 2, hint: "Slow heart rate + GI upset.", rat: "Bradycardia and vomiting (plus anorexia/nausea) are hallmark signs of digoxin toxicity." },
+      { topic: "Cardiac", source: "Belal", q: "A fall in which serum electrolyte dramatically INCREASES the risk of digoxin toxicity?", opts: ["Sodium", "Magnesium", "Potassium", "Calcium"], ans: 2, hint: "Diuretics often waste this electrolyte.", rat: "Hypokalemia (< 3.5 mmol/L) enhances digoxin binding and significantly increases toxicity risk." },
+      { topic: "Cardiac", source: "Belal", q: "What is the normal serum potassium range cited in the course?", opts: ["2.5–4.5 mmol/L", "3.5–5.5 mmol/L", "4.0–6.0 mmol/L", "135–145 mmol/L"], ans: 1, hint: "Classic lab range for K+.", rat: "Normal serum potassium is 3.5 to 5.5 mmol/L." },
+      { topic: "Cardiac", source: "Belal", q: "Which of the following is a symptom of hyperkalemia?", opts: ["Muscle twitching and ventricular fibrillation", "Hypotension and tachycardia", "Increased urinary output", "Hives and itching"], ans: 0, hint: "High K+ disrupts cardiac rhythm and muscle excitability.", rat: "Hyperkalemia manifests with muscle weakness/twitching, bradycardia, ventricular fibrillation, and apnea." },
+      { topic: "Cardiac", source: "Belal", q: "What is the best feeding strategy to conserve energy in an infant with heart failure?", opts: ["Feed strictly every 4 hours", "Wait until the infant cries loudly", "Feed on early hunger signs (e.g., sucking fists)", "Feed flat in supine position"], ans: 2, hint: "Crying burns precious energy.", rat: "Feed at early hunger cues (sucking fists) to prevent crying-induced exhaustion." },
+      { topic: "Cardiac", source: "Belal", q: "At what resting respiratory rate should the nurse withhold oral feedings and transition to gavage in heart failure?", opts: ["20–40 breaths/min", "40–60 breaths/min", "60–80 breaths/min", "80–100 breaths/min"], ans: 3, hint: "Severe tachypnea risks aspiration.", rat: "At 80–100 breaths/min, oral feeding risks aspiration and exhaustion; use gavage feeding." },
+      { topic: "Cardiac", source: "Belal", q: "What feeding schedule and position are recommended for an infant with heart failure?", opts: ["3-hour schedule, semi-upright position", "2-hour schedule, flat position", "5-hour schedule, side-lying", "Continuous feeding, prone"], ans: 0, hint: "Small frequent feeds + gravity help breathing.", rat: "A 3-hour feeding schedule in a semi-upright position helps the infant tolerate feeds without fatigue." },
+      { topic: "Cardiac", source: "Secret Agent", q: "Why does a child with Tetralogy of Fallot squat after exertion?", opts: ["Reduces muscle aches", "Increases cardiac efficiency and SVR", "Enhances gravity", "Decreases blood volume in legs"], ans: 1, hint: "Kinks femoral arteries to push blood to the lungs.", rat: "Squatting increases systemic vascular resistance (afterload), redirecting more blood to the lungs and improving oxygenation." },
+      { topic: "Cardiac", source: "UQU 44", q: "Which congenital heart defect is classified as an OBSTRUCTIVE defect?", opts: ["ASD", "VSD", "Coarctation of the Aorta", "PDA"], ans: 2, hint: "Narrowing of a major vessel.", rat: "Coarctation of the aorta obstructs blood flow out of the heart. ASD, VSD, and PDA increase pulmonary blood flow." },
+      { topic: "Cardiac", source: "Secret Agent", q: "Which areas of the heart are most commonly affected by carditis in rheumatic fever?", opts: ["Coronary arteries", "Heart muscle and mitral valve", "Aortic and pulmonic valves", "Pericardium only"], ans: 1, hint: "The mitral valve is the #1 target.", rat: "Rheumatic fever carditis typically affects the heart muscle (myocardium) and the mitral valve." },
+      { topic: "Cardiac", source: "Secret Agent", q: "Involuntary, purposeless movements of limbs in a child with rheumatic fever are called:", opts: ["Seizure activity", "Hypoxia", "Sydenham's chorea", "Tremors"], ans: 2, hint: "Greek 'chorea' means dance.", rat: "Sydenham's chorea is a major manifestation of rheumatic fever." },
+      { topic: "Cardiac", source: "Secret Agent", q: "Which observation is NOT confirming of a rheumatic fever diagnosis?", opts: ["History of self-limited sore throat", "Reddened rash over trunk/extremities", "Unexplained fever", "Negative antistreptolysin O (ASO) titer"], ans: 3, hint: "ASO titer confirms recent strep infection.", rat: "A negative ASO titer does NOT confirm rheumatic fever." },
+      { topic: "Cardiac", source: "Secret Agent", q: "Which drug is used to treat severe inflammation in rheumatic fever?", opts: ["Acetaminophen", "Antispasmodic", "Diuretic", "Corticosteroids"], ans: 3, hint: "Anti-inflammatory for carditis/chorea.", rat: "Corticosteroids (along with penicillin G prophylaxis) are used in rheumatic fever treatment." },
+
+      // 6. CENTRAL NERVOUS SYSTEM DISORDERS
+      { topic: "CNS", source: "UQU 44", q: "What is the DEFINITIVE diagnostic test for bacterial meningitis?", opts: ["CT scan", "MRI", "Lumbar puncture (CSF analysis)", "EEG"], ans: 2, hint: "Directly samples cerebrospinal fluid.", rat: "Lumbar puncture (CSF culture/analysis) confirms meningitis. Bacterial CSF is cloudy, high WBCs, high protein, low glucose." },
+      { topic: "CNS", source: "Secret Agent", q: "What CSF appearance is expected in bacterial meningitis?", opts: ["Cloudy appearance", "Elevated sugar", "Decreased leukocytes", "Decreased pressure"], ans: 0, hint: "WBCs and bacteria make it turbid.", rat: "Bacterial meningitis CSF is cloudy, with elevated leukocytes, elevated protein, and LOW glucose." },
+      { topic: "CNS", source: "Secret Agent", q: "Which position should a toddler be placed in for a lumbar puncture?", opts: ["Prone, neck flexed", "Sitting up, back straight", "Side-lying with back curved (C-shape)", "Prone, feet elevated"], ans: 2, hint: "Opens up the lumbar intervertebral spaces.", rat: "Side-lying with knees drawn to chest (back curved) widens the spaces between vertebrae for LP." },
+      { topic: "CNS", source: "Thamer Review", q: "Which classic signs help confirm meningitis in older children?", opts: ["Chvostek and Trousseau", "Kernig and Brudzinski signs", "Babinski and Moro", "Murphy and McBurney"], ans: 1, hint: "Remember K & B for meningeal irritation.", rat: "Positive Kernig's and Brudzinski's signs plus nuchal rigidity indicate meningeal irritation." },
+      { topic: "CNS", source: "UQU 44", q: "Which assessment finding is MOST indicative of bacterial meningitis in an infant?", opts: ["Bulging/tense fontanelle & high-pitched cry", "Dry skin", "Bradycardia", "Constipation"], ans: 0, hint: "Open soft spot reflects increased ICP.", rat: "Infants with meningitis typically show a bulging/tense fontanelle, high-pitched cry, irritability, and poor feeding." },
+      { topic: "CNS", source: "Thamer Review", q: "In which age group are Group B Streptococcus (GBS) and E. coli the leading causes of meningitis?", opts: ["Infants > 3 months", "Preschoolers", "Adolescents", "Neonates"], ans: 3, hint: "Acquired from the birth canal.", rat: "GBS and E. coli are the leading causes of neonatal meningitis." },
+      { topic: "CNS", source: "UQU 44", q: "Which nursing intervention helps reduce discomfort in an infant with aseptic meningitis?", opts: ["IV antibiotics", "Provide a quiet, dark environment", "Bright lights and stimulation", "Increase physical activity"], ans: 1, hint: "Photophobia causes pain.", rat: "A dark, quiet environment with minimal stimulation reduces photophobia and discomfort in meningitis." },
+      { topic: "CNS", source: "UQU 44", q: "Which intervention is appropriate for a child with encephalitis in the ICU?", opts: ["Place a pillow under the head", "Keep head in neutral position without a pillow", "Vigorous physical activity", "Increase stimulation"], ans: 1, hint: "Avoid neck flexion with nuchal rigidity.", rat: "Keep the head in a neutral position without a pillow and head of bed slightly elevated to reduce ICP and discomfort." },
+      { topic: "CNS", source: "Thamer Review", q: "A child arrives in the ER with signs of bacterial meningitis. What is the priority intervention?", opts: ["Wait for LP result before treating", "Start antibiotic therapy & isolation precautions", "Give antipyretics only", "Observe for 6 hours"], ans: 1, hint: "Do not delay lifesaving antimicrobials.", rat: "Prompt IV antibiotic therapy and droplet isolation (if meningococcal) are immediate priorities." },
+      { topic: "CNS", source: "Thamer Review", q: "A child suddenly has a tonic-clonic seizure in the playroom. What is the BEST nursing action?", opts: ["Hold the child firmly", "Place a padded tongue blade in mouth", "Ease the child to the floor on their side", "Give oral fluids immediately"], ans: 2, hint: "Protect airway and prevent injury.", rat: "Stay calm, ease the child onto the floor in a side-lying position to maintain a patent airway. NEVER insert objects into the mouth." },
+      { topic: "CNS", source: "Secret Agent", q: "What is the most common cause of seizures in young children?", opts: ["Fever (febrile seizures)", "Head injury", "Metabolic disturbances", "Hypoxia"], ans: 0, hint: "Triggered by rapid temperature rise.", rat: "Fever (febrile seizures) is the most common cause of seizures in young children." },
+      { topic: "CNS", source: "Belal", q: "Which nursing action is a priority to monitor increasing ventricular size in hydrocephalus?", opts: ["Measure abdominal circumference daily", "Measure head circumference daily at largest point", "Weigh every 12 hours", "Hourly urine output"], ans: 1, hint: "Track the enlarging skull.", rat: "Measure head circumference daily at its largest point to detect worsening hydrocephalus and increased ICP." },
+      { topic: "CNS", source: "Thamer Review", q: "Which triad supports a diagnosis of hydrocephalus in a 4-month-old?", opts: ["Large head, tense fontanelle, setting-sun sign", "Small head, early closure", "Sunken fontanelle, poor turgor", "Fever and stiff neck"], ans: 0, hint: "Eyes look downward due to roof pressure.", rat: "Enlarged head, tense fontanelle, dilated scalp veins, and setting-sun eyes are classic signs of hydrocephalus." },
+      { topic: "CNS", source: "Belal", q: "After VP shunt placement for hydrocephalus, how should the infant be positioned post-op?", opts: ["On the operated side", "Prone, head elevated", "On the unoperated side, flat", "Semi-Fowler's"], ans: 2, hint: "Protect the valve and prevent rapid CSF drainage.", rat: "Place on the UNOPERATED side (avoids pressure on shunt valve) and keep flat to prevent too-rapid CSF reduction." },
+      { topic: "CNS", source: "Belal", q: "Which symptoms indicate a CSF shunt infection?", opts: ["Increased appetite", "High-pitched cry and HTN", "Elevated temperature and poor feeding", "Rapid weight gain"], ans: 2, hint: "Signs of systemic infection + CNS irritation.", rat: "Elevated temperature, poor feeding, vomiting, and decreased responsiveness indicate CSF shunt infection." },
+      { topic: "CNS", source: "Belal", q: "What is the difference between meningocele and myelomeningocele?", opts: ["Meningocele has nerves; myelomeningocele does not", "Both have nerves", "Meningocele has NO nerves; myelomeningocele contains meninges, CSF, AND nerves", "Both are hidden defects"], ans: 2, hint: "Myelo = spinal cord/nerves.", rat: "Meningocele contains only meninges and CSF. Myelomeningocele contains meninges, CSF, and spinal nerves." },
+      { topic: "CNS", source: "Belal", q: "What is the preoperative position for an infant with myelomeningocele?", opts: ["Supine", "Prone", "Side-lying", "Infant seat"], ans: 1, hint: "Keep all pressure off the back sac.", rat: "Prone positioning minimizes tension on the sac and prevents rupture/trauma before surgical repair." },
+      { topic: "CNS", source: "Thamer Review", q: "How should the nurse care for an unrepaired myelomeningocele sac before surgery?", opts: ["Keep it moist with a sterile, nonadherent dressing", "Dry sterile dressing daily", "Cover with plastic wrap", "Apply antibiotic powder"], ans: 0, hint: "Prevent drying and infection.", rat: "Keep the sac moist with a sterile, nonadherent dressing (changed q2–4h) and keep free of stool/urine (no diaper)." },
+      { topic: "CNS", source: "Belal", q: "How should you feed an infant kept in the prone position for spina bifida repair?", opts: ["Turn supine to feed", "Hold upright", "Turn the infant's head to one side", "G-tube only"], ans: 2, hint: "Maintain prone while allowing access to mouth.", rat: "Keep the infant prone to protect the sac and turn the head to one side for feeding." },
+      { topic: "CNS", source: "Secret Agent", q: "Which 3 responses are evaluated by the Glasgow Coma Scale (GCS)?", opts: ["Motor, gag reflex, verbal", "Eye opening, motor response, verbal response", "Eye opening, pupillary, motor", "Verbal, pupillary, motor"], ans: 1, hint: "E-M-V.", rat: "GCS evaluates Eye opening, Motor response, and Verbal response. A score of 7 or less indicates coma." },
+      { topic: "CNS", source: "Secret Agent", q: "Which nursing intervention prevents increased ICP in an unconscious child?", opts: ["Suction frequently", "Provide bright stimulation", "Turn head side to side hourly", "Avoid activities that cause pain or crying"], ans: 3, hint: "Minimize stress and straining.", rat: "Avoid pain, crying, straining, and unnecessary suctioning to prevent spikes in ICP." },
+
+      // 7. HEMATOLOGICAL DYSFUNCTION
+      { topic: "Hematology", source: "Thamer Review", q: "What is the most common cause of iron deficiency anemia in a toddler?", opts: ["Excess iron-fortified formula", "Excessive cow's milk with delayed solid foods", "Early solid foods", "High Vitamin C intake"], ans: 1, hint: "'Milk baby' syndrome.", rat: "Excessive cow's milk (poor iron source) with delayed solid foods leads to iron deficiency anemia." },
+      { topic: "Hematology", source: "Thamer Review", q: "Which classic physical findings describe iron deficiency anemia in a 10-month-old?", opts: ["Frontal bossing & splenomegaly", "Thin, cyanotic, clubbing", "Chubby and pale, prone to infection", "Jaundiced with hand-foot swelling"], ans: 2, hint: "Often called 'milk babies'.", rat: "Infants with iron deficiency anemia are often chubby, pale (porcelain-like), irritable, and prone to infection." },
+      { topic: "Hematology", source: "Thamer Review", q: "Which nail change is typical of iron deficiency anemia?", opts: ["Clubbing", "Pitting", "Mees lines", "Koilonychia (spoon nails)"], ans: 3, hint: "Concave, spoon-shaped nails.", rat: "Koilonychia (concave spoon nails) is a classic finding in iron deficiency anemia." },
+      { topic: "Hematology", source: "UQU 44", q: "To enhance absorption, oral iron supplements should be given with:", opts: ["Milk", "Tea", "Orange juice (Vitamin C)", "Yogurt"], ans: 2, hint: "Citrus boosts iron; dairy blocks it.", rat: "Vitamin C (orange juice) enhances iron absorption. Avoid milk, dairy, and tea around dosing." },
+      { topic: "Hematology", source: "Thamer Review", q: "Why should liquid oral iron be given through a straw or syringe?", opts: ["Irritates esophagus", "Improves absorption", "Prevents staining of teeth", "Prevents vomiting"], ans: 2, hint: "Protects tooth enamel.", rat: "Liquid iron stains teeth. Tarry green/black stools are an EXPECTED normal finding during iron therapy." },
+      { topic: "Hematology", source: "Belal", q: "Which diagnostic test CONFIRMS a diagnosis of Sickle Cell Disease (SCD)?", opts: ["Sickledex screening test", "Ferritin level", "Hemoglobin (Hb) electrophoresis", "CBC"], ans: 2, hint: "Separates HbA from abnormal HbS.", rat: "Sickledex is a rapid screening test; Hb electrophoresis definitively confirms SCD." },
+      { topic: "Hematology", source: "UQU 44", q: "A child with sickle cell anemia presents with severe hand/foot pain and SpO2 of 83%. What is the PRIORITY?", opts: ["Start oxygen therapy", "Encourage ambulation", "Restrict fluids", "Apply cold compresses"], ans: 0, hint: "Hypoxia worsens sickling.", rat: "Priority is Oxygen + IV hydration + analgesia. NEVER apply cold compresses (causes vasoconstriction)." },
+      { topic: "Hematology", source: "Belal", q: "Dactylitis (hand-and-foot syndrome) in sickle cell disease is caused by:", opts: ["Excess hydration", "Infarction of short tubular bones", "Bacterial infection", "Calcium deposits"], ans: 1, hint: "Classic vaso-occlusive crisis in young children.", rat: "Dactylitis results from infarction of short tubular bones in the hands and feet." },
+      { topic: "Hematology", source: "Belal", q: "Which sickle cell crisis involves pooling of large quantities of blood in the spleen?", opts: ["Vaso-occlusive crisis", "Aplastic crisis", "Sequestration crisis", "Hyperhemolytic crisis"], ans: 2, hint: "Blood is 'sequestered' in the spleen.", rat: "Splenic sequestration traps blood in the spleen, causing rapid anemia, splenomegaly, and shock risk." },
+      { topic: "Hematology", source: "UQU 44", q: "What is the mode of inheritance of β-Thalassemia?", opts: ["Autosomal recessive (both parents carriers)", "Inherited only from mother", "X-linked disorder", "Spontaneous only"], ans: 0, hint: "25% chance each pregnancy if both parents carry trait.", rat: "Beta-thalassemia is autosomal recessive; both parents must be carriers to produce a child with thalassemia major." },
+      { topic: "Hematology", source: "Belal", q: "Which form of β-thalassemia is also known as 'Cooley anemia'?", opts: ["Thalassemia minor", "Thalassemia trait", "Thalassemia intermedia", "Thalassemia major"], ans: 3, hint: "The most severe homozygous form.", rat: "Thalassemia major (homozygous) is known as Cooley anemia." },
+      { topic: "Hematology", source: "UQU 44", q: "Which facial finding is classically seen in β-thalassemia major?", opts: ["Clubbing", "Generalized edema", "Lip cyanosis", "Facial bone prominence (Chipmunk facies / frontal bossing)"], ans: 3, hint: "Bone marrow expansion reshapes skull/facial bones.", rat: "Severe marrow expansion causes frontal bossing and prominent malar bones (chipmunk facies)." },
+      { topic: "Hematology", source: "Belal", q: "At what ferritin level should iron chelation therapy typically begin for chronic transfusions?", opts: ["After 1st transfusion", "Ferritin > 1000 ng/mL", "Only in organ failure", "At age 18"], ans: 1, hint: "Prevents fatal iron overload.", rat: "Start chelation when ferritin > 1000 ng/mL. Deferasirox/deferiprone are oral; deferoxamine (Desferal) is parenteral." },
+      { topic: "Hematology", source: "Secret Agent", q: "Which test provides a definitive diagnosis of aplastic anemia?", opts: ["BMP", "CBC", "IgG levels", "Bone marrow aspiration"], ans: 3, hint: "Sample the blood-making factory.", rat: "Bone marrow aspiration/biopsy confirms aplastic anemia." },
+
+      // 8. RENAL DYSFUNCTION
+      { topic: "Renal", source: "Thamer Review", q: "Which infection usually precedes acute poststreptococcal glomerulonephritis (AGN)?", opts: ["Group B strep", "Group A beta-hemolytic strep", "Staph aureus", "Viral hepatitis"], ans: 1, hint: "Follows strep throat or skin infection.", rat: "AGN is an immune-complex disease following Group A beta-hemolytic streptococcal infection." },
+      { topic: "Renal", source: "UQU 44", q: "Which urine color is classically associated with Acute Glomerulonephritis (AGN)?", opts: ["Frothy pale urine", "Bright red with clots", "Cola-colored (smoky brown)", "Clear yellow"], ans: 2, hint: "Microscopic blood oxidizes to brown/tea color.", rat: "Cola-colored/smoky brown urine, oliguria, hypertension, and periorbital edema are classic in AGN." },
+      { topic: "Renal", source: "Thamer Review", q: "Which dietary instruction is appropriate for a child being discharged with AGN or edema?", opts: ["No added salt", "High sodium", "High potassium during oliguria", "Protein-free diet"], ans: 0, hint: "Sodium retains water.", rat: "No added salt (sodium restriction) helps control edema and hypertension." },
+      { topic: "Renal", source: "Belal", q: "What are the warning signs of hypertensive encephalopathy in a child with AGN?", opts: ["Fever, cough, sore throat", "Headache, dizziness, and vomiting", "Increased appetite", "Hypotension and bradycardia"], ans: 1, hint: "Increased BP affects the brain.", rat: "Headache, dizziness, abdominal discomfort, and vomiting are early warning signs of hypertensive encephalopathy." },
+      { topic: "Renal", source: "Secret Agent", q: "What is the best way to prevent poststreptococcal glomerulonephritis?", opts: ["Prophylactic antibiotics for all kids", "Give ibuprofen for sore throat", "Test entire classroom", "Complete the entire antibiotic course for strep throat"], ans: 3, hint: "Eradicate the strep bacteria completely.", rat: "Ensuring the child finishes the full prescribed antibiotic course for strep throat prevents AGN." },
+      { topic: "Renal", source: "Thamer Review", q: "Which tetrad defines Nephrotic Syndrome in children?", opts: ["Hematuria, HTN, oliguria", "Massive proteinuria, hypoalbuminemia, hyperlipidemia, edema", "Glycosuria, ketonuria", "Dysuria, fever, flank pain"], ans: 1, hint: "Massive protein loss causes frothy urine.", rat: "Nephrotic syndrome = massive proteinuria, hypoalbuminemia, hyperlipidemia, and edema." },
+      { topic: "Renal", source: "Thamer Review", q: "What is the PRIORITY nursing diagnosis for a child admitted with Nephrotic Syndrome?", opts: ["Impaired urinary elimination", "Deficient fluid volume", "Risk for infection", "Hyperthermia"], ans: 2, hint: "Protein loss & steroid therapy lower immunity.", rat: "Risk for infection (cellulitis, peritonitis, pneumonia, sepsis) is the priority nursing diagnosis." },
+      { topic: "Renal", source: "Belal", q: "Which medication is used for 12 weeks in steroid-resistant nephrotic syndrome?", opts: ["Testosterone", "Penicillin", "Cytoxan (cyclophosphamide)", "Insulin"], ans: 2, hint: "An oral alkylating agent.", rat: "Cytoxan (an oral alkylating agent) is given for 12 weeks to induce remission in frequent-relapsing or steroid-resistant cases." },
+      { topic: "Renal", source: "Secret Agent", q: "Which sleeping position is most comfortable for a child with nephrotic syndrome who has ascites and dyspnea?", opts: ["Supine", "Sims'", "Prone", "Fowler's position"], ans: 3, hint: "Takes pressure off the diaphragm.", rat: "Fowler's position eases breathing when ascites pushes against the diaphragm." },
+      { topic: "Renal", source: "Secret Agent", q: "Which organism is the most common cause of urinary tract infections (UTIs) in children?", opts: ["Klebsiella", "Staphylococcus", "Escherichia coli (E. coli)", "Pseudomonas"], ans: 2, hint: "From the lower GI tract.", rat: "E. coli causes the majority of pediatric UTIs. Teach girls to wipe front to back." },
+      { topic: "Renal", source: "Belal", q: "By what age do newborn hydroceles usually resolve spontaneously?", opts: ["1 month", "6 months", "12 months", "5 years"], ans: 2, hint: "Usually gone by the first birthday.", rat: "Hydroceles (painless peritoneal fluid in the scrotum) usually resolve spontaneously by 12 months." },
+      { topic: "Renal", source: "UQU 44", q: "What is the defining characteristic of hypospadias?", opts: ["Dorsal urethral opening", "Abnormal ventral placement of urethral opening on underside of penis", "Fluid around testis", "Undescended testis"], ans: 1, hint: "HYPO = LOW (underside).", rat: "Hypospadias is ventral placement of the urethral meatus on the underside of the penis." },
+      { topic: "Renal", source: "Belal", q: "Which procedure must be STRICTLY AVOIDED in a neonate born with hypospadias?", opts: ["Feeding tube", "Ultrasound", "Circumcision", "Blood test"], ans: 2, hint: "The foreskin is needed for surgery.", rat: "Avoid neonatal circumcision; the foreskin is used to surgically reconstruct the urethra at 6–12 months." },
+      { topic: "Renal", source: "Thamer Review", q: "Which toys should parents avoid for 2–4 weeks after hydrocele or hypospadias surgery?", opts: ["Reading/coloring", "Straddle (riding) toys", "Puzzles", "Board games"], ans: 1, hint: "Avoid direct pressure on the surgical site.", rat: "Avoid straddle/riding toys for 2–4 weeks to protect the surgical repair." },
+      { topic: "Renal", source: "Belal", q: "Which severe defect features an 'inside-out' exposed bladder and diastasis of the symphysis pubis?", opts: ["Epispadias", "Hydrocele", "Bladder exstrophy", "Cryptorchidism"], ans: 2, hint: "Exstrophy = turned outward.", rat: "Bladder exstrophy is an exposed, inside-out bladder with separation of the pelvic bone (symphysis pubis)." },
+      { topic: "Renal", source: "Secret Agent", q: "When caring for a child with Diabetes Insipidus (DI), the nurse expects to administer:", opts: ["Vasopressin (ADH)", "Lasix", "Regular insulin", "10% dextrose"], ans: 0, hint: "Replaces the missing antidiuretic hormone.", rat: "Diabetes insipidus causes massive water loss; Vasopressin replaces missing ADH." },
+      { topic: "Renal", source: "Secret Agent", q: "What is considered adequate urine output for a critically ill baby with burns?", opts: ["1–2 mL/kg/hour", "0.1 mL/kg/hour", "5 mL/kg/hour", "10 mL/kg/hour"], ans: 0, hint: "Standard pediatric minimum is 1 mL/kg/hr.", rat: "Adequate urine output for infants/young children is 1–2 mL/kg/hour." },
+
+      // 9. MUSCULOSKELETAL DYSFUNCTION
+      { topic: "Musculoskeletal", source: "Thamer Review", q: "Why does bone healing occur faster in children than in adults?", opts: ["Thickened periosteum and generous blood supply", "Thin periosteum and rich blood supply", "Thickened periosteum and poor blood supply", "Weight bearing only"], ans: 0, hint: "Rich vascular supply fuels rapid repair.", rat: "Children's thick periosteum and generous blood supply lead to rapid healing (neonate 2–3 wks, early childhood 4 wks, later childhood 6–8 wks, teen 8–12 wks)." },
+      { topic: "Musculoskeletal", source: "Thamer Review", q: "What should the nurse teach parents about caring for a wet plaster cast?", opts: ["Lift with fingertips", "Elevate, keep dry, lift wet cast with palms only", "Put powder inside", "Cover wet cast with plastic"], ans: 1, hint: "Fingertips cause indentations and pressure sores.", rat: "Support a wet plaster cast with the palms only, elevate the limb, keep dry, and never insert objects inside." },
+      { topic: "Musculoskeletal", source: "Thamer Review", q: "A child in a cast has been crying continuously for an hour. What should the nurse do FIRST?", opts: ["Give analgesic and reassess later", "Check for cracks", "Reassure parents", "Perform a neurovascular assessment"], ans: 3, hint: "Persistent crying can signal compartment syndrome.", rat: "Always perform a neurovascular assessment (5 Ps) first to rule out compartment syndrome." },
+      { topic: "Musculoskeletal", source: "Belal", q: "Which of the 'Five Ps' is considered a LATE and OMINOUS sign of neurovascular compromise?", opts: ["Pain", "Paresthesia", "Pulselessness", "Pallor"], ans: 2, hint: "Loss of blood flow distal to the injury.", rat: "Pulselessness is a late, ominous sign indicating severe circulatory compromise requiring immediate intervention." },
+      { topic: "Musculoskeletal", source: "Belal", q: "Which incomplete fracture bends on one side and fails on the other, like a fresh twig?", opts: ["Plastic deformation", "Buckle fracture", "Complete fracture", "Greenstick fracture"], ans: 3, hint: "Unique to flexible pediatric bones.", rat: "Greenstick fracture is an incomplete break where the bone bends on one side and cracks on the other." },
+      { topic: "Musculoskeletal", source: "Belal", q: "When providing emergency care for an open fracture, what should the nurse do?", opts: ["Reduce the fracture immediately", "Push protruding bone back in", "Cover with a sterile or clean dressing", "Apply heat"], ans: 2, hint: "Prevent contamination without manipulating bone.", rat: "Cover open wounds with a sterile/clean dressing. NEVER push protruding bone back under the skin." },
+      { topic: "Musculoskeletal", source: "Secret Agent", q: "A child with a femur fracture in skin traction has an ABSENT dorsalis pedis pulse. What is the FIRST action?", opts: ["Give analgesic", "Release the skin traction / urgent notify", "Apply ice", "Change position only"], ans: 1, hint: "Relieve the compression causing ischemia.", rat: "Immediately address neurovascular compromise by releasing/checking the traction and notifying the provider." },
+      { topic: "Musculoskeletal", source: "Secret Agent", q: "Damage to the epiphyseal (growth) plate from a pediatric fracture may result in:", opts: ["Rheumatoid arthritis", "Permanent nerve damage", "Osteomyelitis", "Bone growth disruption"], ans: 3, hint: "This is where longitudinal bone growth happens.", rat: "Injury to the epiphyseal plate can disrupt normal longitudinal bone growth." },
+      { topic: "Musculoskeletal", source: "Belal", q: "In torticollis (wry neck), how is the head positioned?", opts: ["Tilted toward affected side, chin pointed opposite", "Tilted away from affected side", "Lateral thoracic curve", "Inward lumbar curve"], ans: 0, hint: "Shortened SCM pulls ear toward shoulder.", rat: "Head is tilted toward the affected side while the chin points toward the opposite side. First-line treatment is gentle stretching exercises." },
+      { topic: "Musculoskeletal", source: "Belal", q: "Which tool is used during initial screening (Adams test) for scoliosis to measure truncal rotation?", opts: ["Cobb technique", "Risser scale", "Scoliometer", "X-ray series"], ans: 2, hint: "A handheld angle meter placed on the back.", rat: "Scoliometer is used for screening; Cobb angle (X-ray) confirms diagnosis; Risser scale assesses skeletal maturity." },
+      { topic: "Musculoskeletal", source: "Belal", q: "Which intervention is essential when repositioning a patient after spinal fusion for scoliosis?", opts: ["Sit up immediately", "Use the log-rolling technique", "Twist freely", "Prone for 24 hours"], ans: 1, hint: "Keep spine aligned as a single unit.", rat: "Log-rolling keeps the spine aligned and protects surgical fusion instrumentation." },
+      { topic: "Musculoskeletal", source: "Thamer Review", q: "Which statement about lordosis in toddlers is correct?", opts: ["Lateral curve of spine", "Needs bracing in toddlers", "Hyperlordosis is a normal finding in toddlers", "Thoracic convex curve"], ans: 2, hint: "Toddlers naturally stand with a swayback.", rat: "Mild hyperlordosis is a normal physiological finding in toddlers." },
+
+      // 10. CONGENITAL ANOMALIES
+      { topic: "Congenital", source: "Thamer Review", q: "What is the main nursing problem in the immediate care of a newborn with cleft lip and palate?", opts: ["Feeding and the parents' reaction", "Hearing loss", "Speech development", "Respiratory infection"], ans: 0, hint: "Nutrition + emotional support.", rat: "Immediate priorities are feeding the infant safely (adapted bottles/syringes) and supporting the parents' emotional reaction." },
+      { topic: "Congenital", source: "Thamer Review", q: "Which preoperative teaching should the nurse give parents before cleft palate repair?", opts: ["Train infant to use a spoon", "Use regular nipple post-op", "Train infant to cup or syringe feeding", "Avoid cup feeding until healed"], ans: 2, hint: "Practice the post-op feeding method early.", rat: "Accustom the infant to cup or syringe feeding several days prior to surgery." },
+      { topic: "Congenital", source: "Belal", q: "Which position MUST be avoided after cleft lip repair?", opts: ["Supine", "Lateral", "Prone", "Sitting upright"], ans: 2, hint: "Do not let the baby rub their lip on the sheet.", rat: "Avoid the prone position to protect the fresh suture line from trauma and friction." },
+      { topic: "Congenital", source: "Belal", q: "What may be used post-op after cleft palate repair to prevent the tongue from obstructing the airway?", opts: ["Nasal cannula", "Tongue stitch", "Oral airway", "Soft diet"], ans: 1, hint: "Surgically placed temporary suture.", rat: "A temporary tongue stitch may be used to prevent posterior displacement of the tongue and airway obstruction." },
+      { topic: "Congenital", source: "Thamer Review", q: "Which items should be avoided after cleft palate repair?", opts: ["Syringe feeding", "Spoons, straws, and rigid utensils", "Cup feeding", "Liquid diet"], ans: 1, hint: "Anything hard or poked into the mouth can tear sutures.", rat: "Avoid spoons, straws, forks, and hard-tipped sippy cups to protect the palate repair." },
+      { topic: "Congenital", source: "UQU 44", q: "Treatment for bilateral clubfoot (talipes equinovarus) should ideally begin during which period?", opts: ["Preschool", "School-age", "Adolescent", "Newborn period"], ans: 3, hint: "Start as early as possible when tissues are flexible.", rat: "Clubfoot treatment (serial casting: correction, maintenance, follow-up) should begin immediately in the newborn period." },
+      { topic: "Congenital", source: "Belal", q: "Which statement best describes cerebral palsy (CP)?", opts: ["Prenatal infection", "Heart disorder", "Disorder of posture and movement from static brain injury", "Degenerative nervous system disease"], ans: 2, hint: "Non-progressive injury to the developing brain.", rat: "CP is a non-progressive disorder of posture and movement (spasticity/poor coordination) caused by static brain injury." },
+      { topic: "Congenital", source: "Thamer Review", q: "A child with cerebral palsy needs help using adaptive utensils for eating and writing. Which referral is best?", opts: ["Physical therapy", "Speech-language therapy", "Special education", "Occupational therapy"], ans: 3, hint: "Focuses on activities of daily living (ADLs).", rat: "Occupational therapy specializes in fine motor skills and adaptive utensils for daily living." },
+
+      // 11. DIABETES MELLITUS & ENDOCRINE
+      { topic: "Diabetes", source: "Secret Agent", q: "A child urinates frequently, feels very thirsty, and is constantly hungry. Which diagnosis fits?", opts: ["Diabetes Mellitus", "Hypoglycemia", "PKU", "Tourette syndrome"], ans: 0, hint: "The 3 P's: polyuria, polydipsia, polyphagia.", rat: "The classic triad of diabetes mellitus is polyuria, polydipsia, and polyphagia." },
+      { topic: "Diabetes", source: "Secret Agent", q: "Diabetic ketoacidosis (DKA) occurs due to excessive accumulation of:", opts: ["Sodium bicarbonate", "Potassium", "Glucose only", "Ketone bodies from fat metabolism"], ans: 3, hint: "Fat breakdown produces acids.", rat: "Lack of insulin forces fat breakdown, producing ketone bodies (acetone) and metabolic acidosis." },
+      { topic: "Diabetes", source: "UQU 44", q: "A child with DKA has fruity breath odor. Which substance causes this?", opts: ["Acetone (ketones)", "Glucose", "Lactate", "Urea"], ans: 0, hint: "Smells like nail polish remover.", rat: "Acetone (ketone bodies) blown off through the lungs produces fruity breath odor." },
+      { topic: "Diabetes", source: "UQU 44", q: "Which respiratory pattern is expected in DKA due to metabolic acidosis?", opts: ["Bradypnea", "Apnea", "Deep and rapid (Kussmaul respirations)", "Wheezing"], ans: 2, hint: "Hyperventilation blows off CO2.", rat: "Kussmaul respirations (deep, rapid breathing) compensate for metabolic acidosis." },
+      { topic: "Diabetes", source: "UQU 44", q: "What is the nurse's FIRST intervention when a child with DKA arrives in the ICU?", opts: ["Obtain venous access for fluid administration", "Give insulin immediately", "Restrict oral fluids", "Encourage ambulation"], ans: 0, hint: "You need an IV line before anything else.", rat: "Obtain IV access first to begin isotonic fluid resuscitation (0.9% normal saline) before insulin." },
+      { topic: "Diabetes", source: "Thamer Review", q: "Which IV solution is used FIRST in a child with DKA?", opts: ["0.9% normal saline", "D5 0.45% NS", "Lactated Ringer's", "D10W"], ans: 0, hint: "Standard isotonic resuscitation fluid.", rat: "0.9% normal saline is started first; replace deficit evenly over 36–48h to avoid cerebral edema." },
+      { topic: "Diabetes", source: "Thamer Review", q: "Which matching correctly describes insulin durations?", opts: ["Novolin R long, Novolin N rapid, Lantus short", "Novolin R short, Novolin N intermediate, Lantus long", "Novolin R rapid, Novolin N long, Lantus intermediate", "Novolin R intermediate, Novolin N short, Lantus long"], ans: 1, hint: "R = Regular (short); N = NPH (intermediate); Lantus = long.", rat: "Novolin R is short-acting, Novolin N is intermediate-acting, and Lantus is long-acting (peakless)." },
+      { topic: "Diabetes", source: "Belal", q: "How many grams of simple carbohydrate should be given to treat mild hypoglycemia in a child?", opts: ["2–5 g", "10–15 g", "25–30 g", "50 g"], ans: 1, hint: "Rule of 15.", rat: "Give 10–15 g of simple carbohydrate (e.g., 8 oz milk, juice, honey, or 1 tbsp table sugar), then follow with a complex carb + protein." },
+      { topic: "Diabetes", source: "Belal", q: "Which behavioral changes commonly signal the onset of hypoglycemia in a child?", opts: ["Increased alertness", "Tearfulness or euphoria", "Excessive thirst", "Deep rapid breathing"], ans: 1, hint: "Adrenergic & neuroglycopenic response.", rat: "Tearfulness, irritability, shakiness, sweating, or euphoria are classic early signs of hypoglycemia." },
+      { topic: "Diabetes", source: "Thamer Review", q: "Which are the principal LONG-TERM microvascular complications of diabetes?", opts: ["Nephropathy, retinopathy, and DKA", "Nephropathy, retinopathy, and neuropathy", "Retinopathy, neuropathy, hypoglycemia", "Cardiovascular only"], ans: 1, hint: "Eyes, kidneys, and nerves.", rat: "Microvascular complications include nephropathy, retinopathy, and neuropathy." },
+      { topic: "Diabetes", source: "Secret Agent", q: "A child with hypothyroidism is receiving levothyroxine (Synthroid). Which finding indicates an adverse drug effect (toxicity)?", opts: ["Dysuria", "Leg cramps", "Tachycardia", "Blurred vision"], ans: 2, hint: "Excess thyroid hormone speeds up the heart.", rat: "Tachycardia indicates excess thyroid hormone (hyperthyroid-like toxicity)." },
+      { topic: "Diabetes", source: "Secret Agent", q: "Growth hormone deficiency is caused by hypofunction of which gland?", opts: ["Anterior pituitary gland", "Posterior pituitary gland", "Parathyroid gland", "Thyroid gland"], ans: 0, hint: "Master gland's front lobe.", rat: "Growth hormone is secreted by the anterior pituitary gland." },
+
+      // 12. THE CHILD WITH CANCER
+      { topic: "Cancer", source: "Thamer Review", q: "A mother asks 'Did I do something to cause my child's cancer?' What is the best response?", opts: ["Caused by lifestyle and diet", "Always inherited", "Results from genetic alterations and is not necessarily hereditary", "Caused by pregnancy infections"], ans: 2, hint: "Reassure the parent—lifestyle rarely causes childhood cancer.", rat: "Childhood cancer results from genetic cellular alterations and is not necessarily hereditary or caused by parental lifestyle." },
+      { topic: "Cancer", source: "Thamer Review", q: "A child on chemo has alopecia and fears bullying at school. What should the nurse advise?", opts: ["Keep home until hair grows back", "Shave head", "Ask teacher to tell everyone", "Wear a hat or wig (hair regrows in 3–6 mo)"], ans: 3, hint: "Support normal school life and body image.", rat: "Encourage wearing a hat or wig; hair typically regrows within 3–6 months." },
+      { topic: "Cancer", source: "UQU 44", q: "Which lab pattern characterizes Tumor Lysis Syndrome (TLS) after chemotherapy?", opts: ["Hypercalcemia, hypokalemia, hypophosphatemia", "Hyperuricemia, hypocalcemia, hyperphosphatemia, hyperkalemia", "Hyponatremia, hypercalcemia", "Hypernatremia, hypophosphatemia"], ans: 1, hint: "'KUP are UP, Calcium is DOWN.'", rat: "Rapid cell lysis releases K+, uric acid, and phosphate (all HIGH). Phosphate binds calcium, causing hypocalcemia." },
+      { topic: "Cancer", source: "UQU 44", q: "A child with a chest tumor has facial/neck cyanosis, upper-extremity edema, and cough. Which emergency is this?", opts: ["Spinal cord compression", "Tumor lysis syndrome", "Superior vena cava (SVC) syndrome", "Hyperleukocytosis"], ans: 2, hint: "Compression of the large vein draining the upper body.", rat: "SVC syndrome compresses the airway and venous return from the head/neck—an acute oncologic emergency." },
+      { topic: "Cancer", source: "UQU 44", q: "Which findings indicate spinal cord compression from a tumor?", opts: ["Facial cyanosis", "Hematuria", "Hyperkalemia", "Extremity weakness, sensory changes, loss of bladder control"], ans: 3, hint: "Standard diagnostic test is MRI.", rat: "Tumor pressure on the spinal cord causes weakness, sensory changes, and loss of bladder/bowel control (MRI confirms)." },
+      { topic: "Cancer", source: "Thamer Review", q: "What is the #1 measure families should take to prevent infection in a neutropenic child (ANC < 500)?", opts: ["Rectal temperatures", "Hand washing by all family members", "Visit crowded places", "Give live vaccines"], ans: 1, hint: "Simple, most effective infection control.", rat: "Strict hand washing is the most important protection for neutropenic children." },
+      { topic: "Cancer", source: "Thamer Review", q: "When should antiemetics be given to a child receiving chemotherapy?", opts: ["1–2 hours after chemo", "Only when vomiting starts", "30–60 minutes before chemo", "Once daily at bedtime"], ans: 2, hint: "Prevent nausea before it starts.", rat: "Administer antiemetics 30–60 minutes prior to chemotherapy and regularly for at least 24 hours after." },
+      { topic: "Cancer", source: "Thamer Review", q: "A child on chemotherapy has painful oral stomatitis. Which nursing action is appropriate?", opts: ["Avoid lemon glycerin swabs and hydrogen peroxide", "Use lemon glycerin swabs", "Use hydrogen peroxide rinses", "Hard-bristle brush"], ans: 0, hint: "Avoid irritating/drying oral products.", rat: "Lemon glycerin swabs and hydrogen peroxide irritate fragile mucosa and should be avoided." },
+      { topic: "Cancer", source: "Thamer Review", q: "How is hemorrhagic cystitis prevented in children receiving chemotherapy?", opts: ["Antibiotics", "High calcium diet", "Aggressive hydration and frequent voiding", "Fluid restriction"], ans: 2, hint: "Flush toxic metabolites from the bladder.", rat: "Hemorrhagic cystitis is sterile bladder inflammation prevented by aggressive hydration and frequent voiding." },
+
+      // 13. CHILD HEALTH IN SAUDI ARABIA
+      { topic: "Saudi Health", source: "Thamer Review", q: "Which program in Saudi Arabia uses a heel-prick blood sample to detect metabolic, endocrine, and blood diseases early?", opts: ["Child Health Passport", "Vaccination Reminder", "Hearing Screening", "National Newborn Screening Program (1426 AH/2005)"], ans: 3, hint: "Done on blotting paper before hospital discharge.", rat: "The National Newborn Screening Program (launched 1426 AH / 2005) screens newborns early for treatable genetic disorders." },
+      { topic: "Saudi Health", source: "Thamer Review", q: "When should the National Newborn Screening heel-prick sample ideally be collected?", opts: ["Within 24 to 72 hours after birth", "After 3 days only", "At 2 weeks", "At 6 months"], ans: 0, hint: "Day 1 to day 3 (up to 28 days if delayed).", rat: "Collect within 24–72 hours of birth (may be taken up to 28 days if missed)." },
+      { topic: "Saudi Health", source: "Thamer Review", q: "What happens if a newborn's screening test result is positive?", opts: ["Repeat in 6 months", "Family is called by coordinator and returns to MOH clinic", "Recorded silently", "Sent to private lab"], ans: 1, hint: "Immediate follow-up for confirmation and treatment.", rat: "The coordinator phones the family to return to the MOH clinic where the physician explains results and initiates care." },
+      { topic: "Saudi Health", source: "Thamer Review", q: "Which condition is a TRUE contraindication to vaccination?", opts: ["Mild runny nose", "Mild redness previously", "Severe allergy to a vaccine component (e.g., egg)", "Low birth weight"], ans: 2, hint: "Risk of anaphylaxis.", rat: "Severe allergy (e.g., egg/prior anaphylaxis) and certain severe immunodeficiencies/neurologic disorders are true contraindications." },
+      { topic: "Saudi Health", source: "Thamer Review", q: "What is the most common expected side effect after childhood vaccination?", opts: ["Pain/redness at injection site and mild fever", "Seizures", "Permanent paralysis", "Apnea"], ans: 0, hint: "Normal immune response lasting 1–2 days.", rat: "Local soreness/redness and mild fever for 1–2 days are common expected vaccine side effects." },
+      { topic: "Saudi Health", source: "Thamer Review", q: "How should a nurse respond to parents who are hesitant about giving multiple vaccines at once?", opts: ["Insist on all injections now", "Postpone all 6 months", "Skip refused vaccines", "Be flexible and offer to spread out the injections"], ans: 3, hint: "Empathetic, non-judgmental communication.", rat: "Acknowledge concerns with empathy, provide accurate information, and offer flexibility to spread out injections if needed." }
+    ];
+
+    const TOPICS = ["All", "Newborn", "High-Risk Neonates", "Respiratory", "GI", "Cardiac", "CNS", "Hematology", "Renal", "Musculoskeletal", "Congenital", "Diabetes", "Cancer", "Saudi Health"];
+
+    // State persisted in localStorage
+    const STORAGE_KEY = 'ped_mastery_bento_v1';
+    let state = {
+      answers: {},       // { [origIdx]: selectedOrigOptIdx }
+      flagged: {},       // { [origIdx]: true }
+      eliminated: {},    // { [origIdx]: [origOptIdx] }
+      streak: 0,
+      theme: 'obsidian',
+      audio: true,
+      shuffleQ: false,
+      shuffleOpt: false,
+      fontScale: 1
+    };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+      state = { ...state, ...saved };
+    } catch (e) {}
+
+    let activeMode = 'study'; // study | exam | missed | flagged
+    let activeTopic = 'All';
+    let filteredIndices = [];
+    let currentPos = 0;
+    let optOrders = {}; // { [origIdx]: [0,1,2,3] }
+    let timerInterval = null;
+    let examSeconds = 0;
+    let examSubmitted = false;
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    // Web Audio API gentle chime / buzz
+    let audioCtx = null;
+    function playFeedback(isCorrect) {
+      if (!state.audio) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        if (isCorrect) {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(587.33, audioCtx.currentTime);
+          osc.frequency.exponentialRampToValueAtTime(880, audioCtx.currentTime + 0.12);
+          gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.22);
+        } else {
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(220, audioCtx.currentTime);
+          osc.frequency.linearRampToValueAtTime(170, audioCtx.currentTime + 0.18);
+          gain.gain.setValueAtTime(0.09, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.24);
+        }
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.25);
+      } catch (e) {}
+    }
+
+    function setTheme(theme) {
+      state.theme = theme;
+      document.documentElement.setAttribute('data-theme', theme);
+      document.getElementById('theme-select').value = theme;
+      saveState();
+    }
+
+    function toggleAudio() {
+      state.audio = !state.audio;
+      document.getElementById('audio-btn').textContent = state.audio ? '🔊' : '🔇';
+      saveState();
+    }
+
+    function toggleLaser() {
+      const on = document.body.classList.toggle('laser-on');
+      const btn = document.getElementById('laser-btn');
+      btn.style.borderColor = on ? 'var(--laser)' : 'var(--border-subtle)';
+      btn.style.color = on ? 'var(--laser)' : 'var(--text-primary)';
+    }
+
+    document.addEventListener('mousemove', e => {
+      if (!document.body.classList.contains('laser-on')) return;
+      const dot = document.getElementById('laser-cursor');
+      dot.style.left = e.clientX + 'px';
+      dot.style.top = e.clientY + 'px';
+    });
+
+    function changeFont(delta) {
+      state.fontScale = Math.min(1.45, Math.max(0.85, (state.fontScale || 1) + delta));
+      document.documentElement.style.setProperty('--q-scale', state.fontScale + 'rem');
+      saveState();
+    }
+
+    function toggleSidebar(open) {
+      const sb = document.getElementById('sidebar');
+      const ov = document.getElementById('mobile-overlay');
+      if (open) { sb.classList.remove('-translate-x-full'); ov.classList.remove('hidden'); }
+      else { sb.classList.add('-translate-x-full'); ov.classList.add('hidden'); }
+    }
+
+    function toggleShuffleQ() {
+      state.shuffleQ = document.getElementById('toggle-shuffle-q').checked;
+      saveState();
+      applyFilters();
+    }
+
+    function toggleShuffleOpt() {
+      state.shuffleOpt = document.getElementById('toggle-shuffle-opt').checked;
+      optOrders = {};
+      saveState();
+      renderQuestion();
+    }
+
+    function getOptOrder(qIdx) {
+      if (!optOrders[qIdx]) {
+        const order = [0, 1, 2, 3];
+        if (state.shuffleOpt) {
+          for (let i = order.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [order[i], order[j]] = [order[j], order[i]];
+          }
+        }
+        optOrders[qIdx] = order;
+      }
+      return optOrders[qIdx];
+    }
+
+    function buildTopicPills() {
+      const wrap = document.getElementById('topic-pills');
+      wrap.innerHTML = '';
+      TOPICS.forEach(t => {
+        const count = t === 'All' ? QUESTIONS.length : QUESTIONS.filter(q => q.topic === t).length;
+        const btn = document.createElement('button');
+        const active = activeTopic === t;
+        btn.className = 'px-2.5 py-1 rounded-full text-[11px] font-bold border transition';
+        btn.style.background = active ? 'var(--accent)' : 'var(--bg-elevated)';
+        btn.style.color = active ? '#fff' : 'var(--text-secondary)';
+        btn.style.borderColor = active ? 'var(--accent)' : 'var(--border-subtle)';
+        btn.textContent = `${t} (${count})`;
+        btn.onclick = () => { activeTopic = t; buildTopicPills(); applyFilters(); };
+        wrap.appendChild(btn);
+      });
+    }
+
+    function setMode(mode) {
+      activeMode = mode;
+      examSubmitted = false;
+      document.getElementById('exam-summary').classList.add('hidden');
+      document.querySelectorAll('.mode-btn').forEach(btn => {
+        const isAct = btn.dataset.mode === mode;
+        btn.style.background = isAct ? 'var(--accent-soft)' : 'var(--bg-elevated)';
+        btn.style.borderColor = isAct ? 'var(--accent)' : 'var(--border-subtle)';
+        btn.style.color = isAct ? 'var(--accent)' : 'var(--text-secondary)';
+      });
+
+      const timerEl = document.getElementById('exam-timer');
+      const submitWrap = document.getElementById('submit-exam-wrap');
+      clearInterval(timerInterval);
+      if (mode === 'exam') {
+        examSeconds = 0;
+        timerEl.classList.remove('hidden');
+        submitWrap.classList.remove('hidden');
+        timerInterval = setInterval(() => {
+          examSeconds++;
+          const m = String(Math.floor(examSeconds / 60)).padStart(2, '0');
+          const s = String(examSeconds % 60).padStart(2, '0');
+          timerEl.textContent = `${m}:${s}`;
+        }, 1000);
+      } else {
+        timerEl.classList.add('hidden');
+        submitWrap.classList.add('hidden');
+      }
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const kw = (document.getElementById('search-input').value || '').trim().toLowerCase();
+      filteredIndices = [];
+      QUESTIONS.forEach((q, idx) => {
+        if (activeTopic !== 'All' && q.topic !== activeTopic) return;
+        if (activeMode === 'missed') {
+          if (state.answers[idx] === undefined || state.answers[idx] === q.ans) return;
+        }
+        if (activeMode === 'flagged' && !state.flagged[idx]) return;
+        if (kw) {
+          const hay = `${q.q} ${q.opts.join(' ')} ${q.rat} ${q.topic} ${q.source}`.toLowerCase();
+          if (!hay.includes(kw)) return;
+        }
+        filteredIndices.push(idx);
+      });
+
+      if (state.shuffleQ) {
+        for (let i = filteredIndices.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [filteredIndices[i], filteredIndices[j]] = [filteredIndices[j], filteredIndices[i]];
+        }
+      }
+
+      currentPos = 0;
+      renderQuestion();
+      renderNavGrid();
+      updateStats();
+    }
+
+    function renderQuestion() {
+      const card = document.getElementById('question-card');
+      card.classList.remove('stage-animate');
+      void card.offsetWidth;
+      card.classList.add('stage-animate');
+
+      const optsWrap = document.getElementById('options-list');
+      const hintBox = document.getElementById('hint-box');
+      const ratBox = document.getElementById('rationale-box');
+      hintBox.classList.add('hidden');
+
+      if (!filteredIndices.length) {
+        document.getElementById('q-index-badge').textContent = '0 / 0';
+        document.getElementById('q-topic-badge').textContent = activeTopic;
+        document.getElementById('q-source-badge').textContent = '-';
+        document.getElementById('q-text').textContent = 'No questions match the current filter or mode.';
+        optsWrap.innerHTML = '';
+        ratBox.classList.add('hidden');
+        document.getElementById('top-progress').style.width = '0%';
+        return;
+      }
+
+      const qIdx = filteredIndices[currentPos];
+      const q = QUESTIONS[qIdx];
+      const userAns = state.answers[qIdx];
+      const elims = state.eliminated[qIdx] || [];
+      const order = getOptOrder(qIdx);
+      const showRationale = (activeMode !== 'exam' || examSubmitted) && userAns !== undefined;
+
+      document.getElementById('q-index-badge').textContent = `Q ${currentPos + 1} / ${filteredIndices.length}`;
+      document.getElementById('q-topic-badge').textContent = q.topic;
+      document.getElementById('q-source-badge').textContent = q.source;
+      document.getElementById('q-text').textContent = q.q;
+      document.getElementById('hint-text').textContent = q.hint;
+
+      const flagBtn = document.getElementById('flag-btn');
+      if (state.flagged[qIdx]) {
+        flagBtn.textContent = '★ Flagged';
+        flagBtn.style.borderColor = 'var(--warn)';
+        flagBtn.style.color = 'var(--warn)';
+      } else {
+        flagBtn.textContent = '☆ Flag';
+        flagBtn.style.borderColor = 'var(--border-subtle)';
+        flagBtn.style.color = 'var(--text-primary)';
+      }
+
+      optsWrap.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      order.forEach((origOptIdx, displayIdx) => {
+        const row = document.createElement('div');
+        row.className = 'flex items-stretch gap-2';
+
+        const btn = document.createElement('button');
+        btn.className = 'opt-btn flex-1 text-left px-4 py-3.5 rounded-2xl flex items-center gap-3 text-sm sm:text-base font-medium';
+        if (elims.includes(origOptIdx)) btn.classList.add('opt-eliminated');
+
+        if (userAns !== undefined) {
+          if (activeMode === 'exam' && !examSubmitted) {
+            if (userAns === origOptIdx) btn.classList.add('opt-selected');
+          } else {
+            if (origOptIdx === q.ans) btn.classList.add('opt-correct');
+            else if (origOptIdx === userAns) btn.classList.add('opt-wrong');
+            btn.disabled = true;
+          }
+        }
+
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-extrabold shrink-0" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">${letters[displayIdx]}</span>
+          <span class="leading-snug">${q.opts[origOptIdx]}</span>
+        `;
+        btn.onclick = () => selectOption(qIdx, origOptIdx);
+        btn.oncontextmenu = (e) => { e.preventDefault(); toggleEliminate(qIdx, origOptIdx); };
+
+        const xBtn = document.createElement('button');
+        xBtn.className = 'px-2.5 rounded-xl bg-[var(--bg-elevated)] border border-[var(--border-subtle)] text-mut hover:text-[var(--danger)] hover:border-[var(--danger)] text-xs font-bold';
+        xBtn.title = 'Eliminate option (Right-click)';
+        xBtn.textContent = '✕';
+        xBtn.onclick = () => toggleEliminate(qIdx, origOptIdx);
+
+        row.appendChild(btn);
+        row.appendChild(xBtn);
+        optsWrap.appendChild(row);
+      });
+
+      if (showRationale) {
+        ratBox.classList.remove('hidden');
+        const isOk = userAns === q.ans;
+        document.getElementById('rationale-status').textContent = isOk ? '✓ Correct' : '✗ Incorrect';
+        document.getElementById('rationale-status').style.color = isOk ? 'var(--success)' : 'var(--danger)';
+        document.getElementById('rationale-text').textContent = q.rat;
+      } else {
+        ratBox.classList.add('hidden');
+      }
+
+      const pct = ((currentPos + 1) / filteredIndices.length) * 100;
+      document.getElementById('top-progress').style.width = pct + '%';
+    }
+
+    function selectOption(qIdx, origOptIdx) {
+      if (activeMode !== 'exam' && state.answers[qIdx] !== undefined) return;
+      if (examSubmitted) return;
+      state.answers[qIdx] = origOptIdx;
+
+      if (activeMode !== 'exam') {
+        const isOk = origOptIdx === QUESTIONS[qIdx].ans;
+        state.streak = isOk ? (state.streak || 0) + 1 : 0;
+        playFeedback(isOk);
+      } else {
+        playFeedback(true);
+      }
+      saveState();
+      renderQuestion();
+      renderNavGrid();
+      updateStats();
+    }
+
+    function toggleEliminate(qIdx, origOptIdx) {
+      if (!state.eliminated[qIdx]) state.eliminated[qIdx] = [];
+      const i = state.eliminated[qIdx].indexOf(origOptIdx);
+      if (i >= 0) state.eliminated[qIdx].splice(i, 1);
+      else state.eliminated[qIdx].push(origOptIdx);
+      saveState();
+      renderQuestion();
+    }
+
+    function clearEliminations() {
+      if (!filteredIndices.length) return;
+      delete state.eliminated[filteredIndices[currentPos]];
+      saveState();
+      renderQuestion();
+    }
+
+    function toggleHint() {
+      if (!filteredIndices.length) return;
+      document.getElementById('hint-box').classList.toggle('hidden');
+    }
+
+    function toggleFlag() {
+      if (!filteredIndices.length) return;
+      const qIdx = filteredIndices[currentPos];
+      state.flagged[qIdx] = !state.flagged[qIdx];
+      saveState();
+      renderQuestion();
+      renderNavGrid();
+      updateStats();
+    }
+
+    function prevQuestion() {
+      if (currentPos > 0) { currentPos--; renderQuestion(); renderNavGrid(); }
+    }
+    function nextQuestion() {
+      if (currentPos < filteredIndices.length - 1) { currentPos++; renderQuestion(); renderNavGrid(); }
+    }
+
+    function submitExam() {
+      examSubmitted = true;
+      clearInterval(timerInterval);
+      let correct = 0;
+      filteredIndices.forEach(idx => {
+        if (state.answers[idx] === QUESTIONS[idx].ans) correct++;
+      });
+      const pct = filteredIndices.length ? Math.round((correct / filteredIndices.length) * 100) : 0;
+      const banner = document.getElementById('exam-summary');
+      banner.classList.remove('hidden');
+      document.getElementById('exam-summary-text').textContent = `Score: ${correct} / ${filteredIndices.length} (${pct}%) — Time: ${document.getElementById('exam-timer').textContent}`;
+      renderQuestion();
+      renderNavGrid();
+      updateStats();
+    }
+
+    function renderNavGrid() {
+      const grid = document.getElementById('nav-grid');
+      grid.innerHTML = '';
+      filteredIndices.forEach((qIdx, pos) => {
+        const b = document.createElement('button');
+        b.textContent = pos + 1;
+        b.className = 'h-7 rounded-lg text-[11px] font-bold border transition';
+        const ans = state.answers[qIdx];
+        if (pos === currentPos) b.style.borderWidth = '2px';
+        if (ans !== undefined && (activeMode !== 'exam' || examSubmitted)) {
+          const ok = ans === QUESTIONS[qIdx].ans;
+          b.style.background = ok ? 'var(--success-soft)' : 'var(--danger-soft)';
+          b.style.color = ok ? 'var(--success)' : 'var(--danger)';
+          b.style.borderColor = ok ? 'var(--success)' : 'var(--danger)';
+        } else if (ans !== undefined) {
+          b.style.background = 'var(--accent-soft)';
+          b.style.color = 'var(--accent)';
+          b.style.borderColor = 'var(--accent)';
+        } else {
+          b.style.background = 'var(--bg-elevated)';
+          b.style.color = 'var(--text-secondary)';
+          b.style.borderColor = pos === currentPos ? 'var(--accent)' : 'var(--border-subtle)';
+        }
+        if (state.flagged[qIdx]) {
+          b.style.boxShadow = 'inset 0 -3px 0 var(--warn)';
+        }
+        b.onclick = () => { currentPos = pos; renderQuestion(); renderNavGrid(); };
+        grid.appendChild(b);
+      });
+    }
+
+    function updateStats() {
+      const total = QUESTIONS.length;
+      document.getElementById('unique-count-badge').textContent = `${total} Unique Qs`;
+      const answeredKeys = Object.keys(state.answers);
+      const answered = answeredKeys.length;
+      const correct = answeredKeys.filter(k => state.answers[k] === QUESTIONS[k].ans).length;
+      const flagged = Object.values(state.flagged).filter(Boolean).length;
+      const pct = answered ? Math.round((correct / answered) * 100) : 0;
+
+      document.getElementById('stat-answered').textContent = answered;
+      document.getElementById('stat-correct').textContent = correct;
+      document.getElementById('stat-streak').textContent = (state.streak || 0) + '🔥';
+      document.getElementById('stat-flagged').textContent = flagged + '★';
+      document.getElementById('ring-pct').textContent = pct + '%';
+
+      const circ = 207.35;
+      const offset = circ - (pct / 100) * circ;
+      document.getElementById('ring-progress').style.strokeDashoffset = offset;
+    }
+
+    function printAnswerKey() {
+      const list = document.getElementById('print-list');
+      list.innerHTML = '';
+      QUESTIONS.forEach((q, i) => {
+        const div = document.createElement('div');
+        div.style.borderBottom = '1px solid #ddd';
+        div.style.paddingBottom = '8px';
+        div.innerHTML = `<strong>${i + 1}. [${q.topic} | ${q.source}]</strong> ${q.q}<br><span style="color:#059669;font-weight:bold;">Answer: ${q.opts[q.ans]}</span><br><small>${q.rat}</small>`;
+        list.appendChild(div);
+      });
+      window.print();
+    }
+
+    function openResetModal() {
+      const m = document.getElementById('reset-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeResetModal() {
+      const m = document.getElementById('reset-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+    function confirmReset() {
+      state.answers = {};
+      state.flagged = {};
+      state.eliminated = {};
+      state.streak = 0;
+      examSubmitted = false;
+      saveState();
+      closeResetModal();
+      applyFilters();
+    }
+
+    // Keyboard shortcuts (1-4 or A-D, ArrowLeft/Right, H, E, F)
+    document.addEventListener('keydown', e => {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+      if (!filteredIndices.length) return;
+      const qIdx = filteredIndices[currentPos];
+      const order = getOptOrder(qIdx);
+      const key = e.key.toLowerCase();
+
+      if (['1', '2', '3', '4'].includes(key)) {
+        selectOption(qIdx, order[parseInt(key, 10) - 1]);
+      } else if (['a', 'b', 'c', 'd'].includes(key)) {
+        selectOption(qIdx, order[key.charCodeAt(0) - 97]);
+      } else if (e.key === 'ArrowRight') {
+        nextQuestion();
+      } else if (e.key === 'ArrowLeft') {
+        prevQuestion();
+      } else if (key === 'h') {
+        toggleHint();
+      } else if (key === 'e') {
+        document.getElementById('rationale-box').classList.toggle('hidden');
+      } else if (key === 'f') {
+        toggleFlag();
+      }
+    });
+
+    // Init App
+    (function init() {
+      setTheme(state.theme || 'obsidian');
+      document.getElementById('audio-btn').textContent = state.audio ? '🔊' : '🔇';
+      document.getElementById('toggle-shuffle-q').checked = !!state.shuffleQ;
+      document.getElementById('toggle-shuffle-opt').checked = !!state.shuffleOpt;
+      document.documentElement.style.setProperty('--q-scale', (state.fontScale || 1) + 'rem');
+      buildTopicPills();
+      applyFilters();
+    })();
+  </script>
+</body>
+</html>
